@@ -13,17 +13,19 @@ encoding: "utf-8"
 side_bar_repo_limit: 5
 repository: bestop/ajoybus
 # 对 css 和 js 资源的 cdn 加速配置
+# 启用后静态资源与文章图片改由 jsDelivr CDN 分发（分支已修正为 @gh-pages）
+# 如需回退直接访问 GitHub Pages，改为 false 即可
 cdn:
     jsdelivr:
-        enabled: false
+        enabled: true
 # 组件配置
 components:
     # 分享
     share:
         enabled: false
-    # 不蒜子访问统计
+    # 不蒜子访问统计（enabled: true 可在页脚展示访问量）
     busuanzi:
-        enabled: flase
+        enabled: false
         start_date: 2020-05-03
 # 压缩页面内容
 compress_html:
@@ -111,8 +113,10 @@ collections:
 # ---------------- #
 # support provider: disqus, gitment, gitalk
 comments_provider: gitalk
-# !!!重要!!! 请修改下面这些信息为你自己申请的
-# !!!Important!!! Please modify infos below to yours
+# !!!安全提醒!!! 原 OAuth client_secret 曾提交到公开仓库，已全部清空。
+# 旧密钥在 git 历史中仍可见，请务必到 GitHub → Settings → Developer settings
+# → OAuth Apps 重置 secret 使旧值彻底失效，再填回下面（gitalk 属前端
+# 组件，新填的 secret 同样会对访客可见，介意可改用静态评论方案 giscus）
 # https://disqus.com
 disqus:
     username: 
@@ -121,14 +125,14 @@ gitment:
     owner: bestop
     repo: gitment
     oauth:
-        client_id: c7e446ba4755d4f593d5
-        client_secret: b0559aba16da3cce9ef74675ffa876d399977b3e
+        client_id: 
+        client_secret: 
 # https://github.com/gitalk/gitalk#install
 gitalk:
    owner: bestop
    repo: gitment
-   clientID: c7e446ba4755d4f593d5
-   clientSecret: b0559aba16da3cce9ef74675ffa876d399977b3e
+   clientID: 
+   clientSecret: 
 # 在使用其它评论组件时可点击显示 Disqus
 lazy_load_disqus : false
 
@@ -145,7 +149,10 @@ simple_jekyll_search:
 #      Google      #
 # ---------------- #
 google:
-    analytics_id: UA-80669434-11
+    # Google Analytics 4 衡量 ID：UA- 旧版已于 2023 年 7 月停用。
+    # 到 https://analytics.google.com 创建媒体资源和网站数据流后，
+    # 把形如 G-XXXXXXXXXX 的衡量 ID 填到下行，留空则不加载统计代码。
+    analytics_id: 
     adsense:
         footer: true
         sidebar: true 
