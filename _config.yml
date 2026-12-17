@@ -4,9 +4,11 @@
 baseurl:
 url: https://c.hikid.org
 date_format: "ordinal"
-title: 欢乐巴士
+title: 童学启蒙
 subtitle: "HiKid.ORG"
-description: "欢迎来到欢乐巴士亲子社区，亲子经验交流，学习资源分享，愿在宝宝的成长路上，我们共同前行！"
+description: "🏠童学启蒙，亲子分享🤝
+欢迎来到童学启蒙亲子社区，亲子经验交流，学习资源分享。
+愿在宝宝的成长路上，我们共同前行！"
 keywords: 亲子, 启蒙, 教育, 资源,分享
 timezone: Asia/Shanghai
 encoding: "utf-8"
@@ -42,7 +44,7 @@ author: JoyBus
 organization: 
 organization_url: 
 github_username: bestop
-location: 3-12岁儿童通识启蒙教育
+location: 0-12岁儿童通识启蒙教育
 email: bestopjoe@gmail.com
 
 # ---------------- #
