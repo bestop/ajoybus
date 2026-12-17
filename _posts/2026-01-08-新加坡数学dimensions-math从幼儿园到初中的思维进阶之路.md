@@ -7,10 +7,10 @@ permalink: /2026/01/08/新加坡数学dimensions-math从幼儿园到初中的思
 layout: post
 ---
 
-<p><img alt="图片" src="/images/wp/20654-1.png"/><br/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20654-1.png"/><br/></p>
 <p>《Dimensions Math》是一套深受家长和教育者喜爱的数学练习教材，它源自于新加坡的数学教育体系，并经过精心改编以适应全球不同学生的学习需求。这套教材不仅覆盖了从幼儿园到初中的广泛数学知识点，还通过其独特的教学方法和丰富的练习题设计，极大地激发了孩子们对数学的兴趣和热情。</p>
 <p>这套教材和《Singapore Math Primary Mathematics》都是来自同一个出版社——Singapore Math出版社。</p>
-<p><img alt="图片" src="/images/wp/20654-2.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20654-2.png"/></p>
 <p>Dimensions Math的核心优势在于其<strong>“具象→形象→抽象”（CPA教学法）</strong>的认知路径，这一设计完美契合儿童思维发展规律：</p>
 <ol>
 <li><strong>具象阶段（Concrete）</strong><br/>
@@ -24,7 +24,7 @@ layout: post
 </li>
 </ol>
 <p>这种“从动手到动脑”的进阶模式，避免了机械记忆公式，而是通过<strong>建模思维</strong>让孩子理解“为什么这样算”。例如，在解决应用题时，孩子会先画图分析数量关系，再选择算法，而非直接套用题型模板。</p>
-<p><img alt="图片" src="/images/wp/20654-3.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20654-3.png"/></p>
 <p>Dimensions Math覆盖幼儿园（PK）至初中（G8）全阶段，每年级分A/B两册（对应上下学期），形成<strong>“科学分级+循环巩固”</strong>的知识网络：</p>
 <ul>
 <li><strong>低龄段（PK-G2）</strong><br/>
@@ -38,5 +38,5 @@ layout: post
 </li>
 </ul>
 <p>教材特别设置<strong>“挑战题”（Challenging）</strong>模块，针对学有余力的学生提供竞赛级思维训练。例如，在G5级别中，孩子需通过逻辑推理解决“鸡兔同笼”问题的变式题，培养创造性解题能力。</p>
-<p><img alt="图片" src="/images/wp/20654-4.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20654-4.png"/></p>
 <p>在AI时代，数学教育的目标已从“计算能力”转向“思维素养”。Dimensions Math通过CPA教学法、螺旋式课程设计和国际化适配，为孩子构建了一条从具象感知到抽象推理的思维进阶之路。它不仅是一本教材，更是一套<strong>“可迁移的思维工具箱”</strong>——当孩子学会用建模拆解问题、用逻辑推导结论时，他们获得的不仅是数学成绩的提升，更是应对未来复杂挑战的核心能力。</p>

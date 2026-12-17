@@ -50,7 +50,7 @@ layout: post
 <p>不同的听力考试题型不一样，但是大致都分为细节题，大意题，推断题，填空题，以及理解题。  平常学/校的学习听力练习会比较少，因此可以利用暑期来专门练习提升听力。 </p>
 <hr/>
 <p>在尝试和了解了各种英语听力学习的教材后，在此推荐一本完全结合英文表达习惯，系统训练听力技巧特点的教材—<strong>Listening Time. </strong></p>
-<p><img alt="图片" height="790" src="/images/wp/20782-1.png" width="750"/></p>
+<p><img alt="图片" height="790" src="https://bp.hikid.org/wp/20782-1.png" width="750"/></p>
 <p>美国原版教材，由 Compass 出版社出版。一共包含三个不同的等级，适合不同程度的英语学习者练习听力。 每一个话题，都会有专门的词汇短语补充 (Vocabulary Building)，英语原声录音, 练专门的听力技巧 (Listening Skills). </p>
 <p><strong>为什么选它 </strong></p>
 <p>1.  出版单位可靠，由美国compass 出版社出版。<br/>
@@ -59,7 +59,7 @@ layout: post
 </p>
 <p>3. 在听力过程中，书中遵循先听后说的学习规律，每册书分20个单元，60种不同场景的话题，非常贴合孩子们的年龄：涉及有宠物，音乐，游戏，超/市购物，制作食品，制作面、具，度假，旅游，做家务，搭建树屋，运动，上学，保护动物，环保等丰富宽泛的话题。将高频词汇和句型结构完/美结合。同时增加引导说与写的练习。词汇非常广泛，实用性强，词汇积累不枯燥乏味。 </p>
 <p>4. 和 Listening Time  配套的还有一套是 Speaking Time， 话题保持一致，在听力精进输入完之后， 顺延进行口语的输出。 </p>
-<p><img alt="图片" height="521" src="/images/wp/20782-2.png" width="622"/></p>
+<p><img alt="图片" height="521" src="https://bp.hikid.org/wp/20782-2.png" width="622"/></p>
 <hr/>
 <p><strong>怎么学？</strong></p>
 <p><strong>（1）Warm up  热身+背景知识补充</strong></p>
@@ -74,15 +74,15 @@ layout: post
 <p>对应的词汇在听力中以反复的形式出现，并且也为口语的输出做积累准备。</p>
 <hr/>
 <p>内容展示</p>
-<p><img alt="图片" src="/images/wp/20782-3.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20782-3.png"/></p>
 <p>本书共三个级别，包括学生用书、练习册和配套音频。每册书分<strong>20个单元</strong>，含60种不同场景，包括宠物、音乐、游戏、购物、旅游度假、运动、环保、动物保护等丰富的话题。</p>
 <p>
-<img alt="图片" src="/images/wp/20782-4.png"/>
+<img alt="图片" src="https://bp.hikid.org/wp/20782-4.png"/>
 </p><p>
 每册书有听力段落和对话，将高频词汇和句型结构完美结合。还搭配各种活动，用以加强巩固各单元的词汇、语法等知识点。</p>
-<p><img alt="图片" src="/images/wp/20782-5.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20782-5.png"/></p>
 <p>每个单元学习完后都有一个小测试对本单元的主要目标进行总结。</p>
-<p><img alt="图片" src="/images/wp/20782-6.png"/></p>
+<p><img alt="图片" src="https://bp.hikid.org/wp/20782-6.png"/></p>
 <p>全书采用彩色照片，在每个单元引入新词，在段落中呈现常见表达，测验部分利于检查学习进展，附带的大量练习帮助学生提高听力理解水平。</p>
-<p><img alt="图片" height="957" src="/images/wp/20782-7.png" width="750"/></p>
+<p><img alt="图片" height="957" src="https://bp.hikid.org/wp/20782-7.png" width="750"/></p>
 <p>这套书直接与剑桥KET、PET对接，非常适合应试练习。</p>
