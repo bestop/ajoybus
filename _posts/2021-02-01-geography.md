@@ -9,7 +9,7 @@ isTop: false
 ---
 
 <p>
-<img src="/images/33280-bcae5ccda09eee16.png" />
+<img src="https://bp.hikid.org/images/33280-bcae5ccda09eee16.png" />
 </p>
 <p style="color:#404040;font-family:Georgia, &quot;font-size:16px;background-color:#FFFFFF;">
 	如果非要给孩子选一套百科书籍，那么毫无疑问，<span style="font-weight:600;">《国家地理》是你最好的选择。</span> 
@@ -49,7 +49,7 @@ isTop: false
 		<div class="image-container-fill">
 		</div>
 		<div class="image-view">
-			<img class="" src="/images/33280-c68c25eb62626876.png" style="width:auto;height:auto;" /> 
+			<img class="" src="https://bp.hikid.org/images/33280-c68c25eb62626876.png" style="width:auto;height:auto;" /> 
 		</div>
 	</div>
 </div>
@@ -76,7 +76,7 @@ isTop: false
 		<div class="image-container-fill">
 		</div>
 		<div class="image-view">
-			<img class="" src="/images/33280-fa3f18c10395a536.png" style="width:auto;height:auto;" /> 
+			<img class="" src="https://bp.hikid.org/images/33280-fa3f18c10395a536.png" style="width:auto;height:auto;" /> 
 		</div>
 	</div>
 </div>

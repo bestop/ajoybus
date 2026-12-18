@@ -6,7 +6,7 @@ description:
 keywords: 数学, 绘本
 ---
 
-![MathStart_JoyBus.TK](/public/MathStart.jpg)  
+![MathStart_JoyBus.TK](https://bp.hikid.org/public/MathStart.jpg)  
 <p>
 	这套数学绘本，由美国著名作家Stuart J. Murphy（斯图尔特·J·墨菲）和30多位国际插画家合作绘制。<br />
 由美国知名出版集团Harper Collins Children’s Book（哈珀·柯林斯）出版，是Harper

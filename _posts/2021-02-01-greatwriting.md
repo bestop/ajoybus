@@ -7,7 +7,7 @@ hideInList: false
 feature: /post-images/2020-03-01-greatwriting.png
 isTop: false
 ---
-<img src="/images/33280-1c0c22488c57fc7d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+<img src="https://bp.hikid.org/images/33280-1c0c22488c57fc7d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 <p>
 	今天要分享的《Great Writing》超级强大，被鸡血圈评价为“简直造福中国学生，单是刷完F阶段，保证在小学阶段所有大大小小的英语考试阅读写作直接满分过！”
 </p>
@@ -15,7 +15,7 @@ isTop: false
 	下面是某大V爸为了让娃考上私校，准备阶段刷书书单：
 </p>
 <div>
-	<img src="/images/33280-9ee7e3bba24d1c35.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-9ee7e3bba24d1c35.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -23,7 +23,7 @@ isTop: false
 	还有去年那枚8岁半娃过了CAE的牛妈的写作鸡娃贴：
 </p>
 <div>
-	<img src="/images/33280-8d3fe2c761a6dfc6.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-8d3fe2c761a6dfc6.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -31,7 +31,7 @@ isTop: false
 	以及朋友圈有名的高知妈妈关于娃英语学习的分享。
 </p>
 <div>
-	<img src="/images/33280-76b90160686befe4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-76b90160686befe4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -66,7 +66,7 @@ isTop: false
 	剑桥考试参照的A1～C2欧盟标准，也是Great Writing参照的标准。从F～5，它们的对应关心如下。
 </p>
 <div>
-	<img src="/images/33280-ec6c3b56db4796f0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ec6c3b56db4796f0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -80,7 +80,7 @@ isTop: false
 	Foundation级别从基础的遣词造句开始。重点是基本句子结构和语法， 词汇和拼写。
 </p>
 <div>
-	<img src="/images/33280-a95e2a3517d758b7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-a95e2a3517d758b7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -94,7 +94,7 @@ isTop: false
 	进阶到Level1，写作练习以构成段落的句子为中心。如何表达不同的时态，如何写出有细节丰富的复杂句，以及段落基本结构，如何联句成段...
 </p>
 <div>
-	<img src="/images/33280-71625de223a4213d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-71625de223a4213d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -108,7 +108,7 @@ isTop: false
 	Level 2是中阶水平。以构成文章的段落为学习的主题。学生将掌握一个好的段落的由那些部分组成，5种不同段落写作方法。以及一篇短文的基本构成和写作手法。
 </p>
 <div>
-	<img src="/images/33280-2c411725e5159a76.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-2c411725e5159a76.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -122,7 +122,7 @@ isTop: false
 	Leve3和Level4，以不同文体的短文写作为主，比如叙事类文章，议论文...&nbsp;&nbsp;
 </p>
 <div>
-	<img src="/images/33280-c50560b5d7452f72.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-c50560b5d7452f72.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -160,7 +160,7 @@ isTop: false
 	比如三单元是关于一般现在时的句子的写作。这单元的语法重点是关于动词的使用。首先从什么是动词开始，
 </p>
 <div>
-	<img src="/images/33280-59cb006021460537.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-59cb006021460537.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -168,12 +168,12 @@ isTop: false
 	一般现在时中动词三单的变换规则。
 </p>
 <div>
-	<img src="/images/33280-d3cfb52bb176ccb9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-d3cfb52bb176ccb9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-aa1616c79d22c5c8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-aa1616c79d22c5c8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -181,7 +181,7 @@ isTop: false
 	还有写作中常犯的语法错误总结。
 </p>
 <div>
-	<img src="/images/33280-f2a18693bbd1739c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-f2a18693bbd1739c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -189,7 +189,7 @@ isTop: false
 	每单元还有大量语法练习，难度也是逐渐加大。
 </p>
 <div>
-	<img src="/images/33280-30a9c6254af8fc09.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-30a9c6254af8fc09.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -200,7 +200,7 @@ isTop: false
 	每个单元还专门整理了写作中常用词汇。比如三单元中的20个动词列表，后面还配有例句，方便孩子们记忆和学习。
 </p>
 <div>
-	<img src="/images/33280-7f3d034d06884216.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-7f3d034d06884216.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -214,7 +214,7 @@ isTop: false
 	比如重新排列单词，组成一个完整句子的练习。
 </p>
 <div>
-	<img src="/images/33280-8938a278ed02243a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-8938a278ed02243a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -222,7 +222,7 @@ isTop: false
 	通过添加助动词，将肯定句变否定句的练习。其中第三人称单数动词没有变回原型，是孩子最经常犯的错误之一。
 </p>
 <div>
-	<img src="/images/33280-495c1f55636a1ed0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-495c1f55636a1ed0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -230,7 +230,7 @@ isTop: false
 	句子改错练习的难度明显增加。其中既有大小写，标点符号这些基本的错误，也有介词使用不当这些不太容易发现的错误。
 </p>
 <div>
-	<img src="/images/33280-c4c49939d28e588d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-c4c49939d28e588d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -238,7 +238,7 @@ isTop: false
 	由于篇幅有限，就不一一详细介绍了，小编已经整理好从Foundation到Level 5，一共6个级别的学生书和教师书电子版！
 </p>
 <div>
-	<img src="/images/33280-43ae8e8b76bd5cbf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-43ae8e8b76bd5cbf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

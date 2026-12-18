@@ -11,7 +11,7 @@ isTop: false
 	《哈利·波特》是英国著名作家J·K·罗琳的魔法文学系列小说，共7部，其中前六部以霍格沃茨魔法学校为主要舞台，描写的是主人公哈利·波特在霍格沃茨魔法学校六年的学习生活和冒险故事。第七本描写的是哈利·波特在校外寻找魂器并消灭伏地魔的故事。该系列小说被翻译成67种语言，所有版本的总销售量逾10亿本（截至2016年），名列世界上最畅销小说之列。
 </p>
 <div>
-	<img src="/images/33280-8fbef16e6645a85b.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-8fbef16e6645a85b.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -19,7 +19,7 @@ isTop: false
 	哈利波特：生于1980年7月31日，是詹姆·波特和莉莉·波特的独生子。他是伊诺特‧皮福雷的后裔（在国王十字车站与邓布利多谈话中证实），而书中的反派势力伏地魔，则是卡德马‧皮福雷之后代，因此两人有共同的祖先。有着黑发绿眼，头上有一道伤疤。
 </p>
 <div>
-	<img src="/images/33280-d8ca4916d26331bf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-d8ca4916d26331bf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -27,7 +27,7 @@ isTop: false
 	赫敏格兰杰：在书中以一个喜好钻研学术及无所不知的女孩形象出现，有时显得独断专行，她的知识在他们许多的冒险旅程中证明有用。她唯一不喜爱的一个主科是占卜学，认为是“不精确”的学问。
 </p>
 <div>
-	<img src="/images/33280-569e184fdda2ebd4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-569e184fdda2ebd4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -35,7 +35,7 @@ isTop: false
 	罗恩韦斯莱：韦斯莱家族是古老的纯血统家族，他们都拥有一头火焰般的红发。罗恩的爸爸是魔法部禁止滥用麻瓜物品司的员工，薪金不高，孩子又多，所以罗恩大多数的东西都是二手的，他很在意这一点。
 </p>
 <div>
-	<img src="/images/33280-b4afd999ea4bf043.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-b4afd999ea4bf043.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -58,7 +58,7 @@ isTop: false
 	罗琳的书对于培养人的阅读能力真的超棒，从第一本只需要三到五千词汇就可以看懂的书，到后期每本不断的加厚，随着情节的深奥，书的难度也慢慢加深，风格也慢慢由协趣童话转为严肃的青年冒险作品，读完一整套对于阅读理解能力和词汇量都是非常大的帮助。今天给大家分享11集《Learn English with Harry Potter》跟着哈利波特学英语系列的小视频，在国外油管上有着超高播放量！
 </p>
 <div>
-	<img src="/images/33280-ec817338a31fbb84.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ec817338a31fbb84.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

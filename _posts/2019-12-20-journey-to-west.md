@@ -5,7 +5,7 @@ categories: 英语启蒙
 description: 
 keywords: 英语, 动画
 ---
-![JoyBus.TK](/public/xyj.jpg)
+![JoyBus.TK](https://bp.hikid.org/public/xyj.jpg)
 <p>
   《西游记》改编自明代小说家吴承恩同名文学古典名著。该剧讲述的是孙悟空、猪八戒、沙僧辅保大唐高僧玄奘去西天取经，
   师徒四人一路跋山涉水，降妖伏怪，历经八十一难，取回真经，终修正果的故事。西游记作为我国四大名著之一，

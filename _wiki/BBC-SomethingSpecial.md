@@ -22,7 +22,7 @@ topmost: flase
       <div class="image-container-fill">
       </div>
       <div class="image-view">
-        <img class="" src="/public/33280-768205fc04aaee3f.webp" style="width:auto;height:auto;" />
+        <img class="" src="https://bp.hikid.org/public/33280-768205fc04aaee3f.webp" style="width:auto;height:auto;" />
       </div>
     </div>
   </div>
@@ -40,7 +40,7 @@ topmost: flase
       <div class="image-container-fill">
       </div>
       <div class="image-view">
-        <img class="" src="/public/33280-e3ce53c76b10d4b8.webp" style="width:auto;height:auto;" />
+        <img class="" src="https://bp.hikid.org/public/33280-e3ce53c76b10d4b8.webp" style="width:auto;height:auto;" />
       </div>
     </div>
   </div>
@@ -49,7 +49,7 @@ topmost: flase
       <div class="image-container-fill">
       </div>
       <div class="image-view">
-        <img class="" src="/public/33280-e599f0952c188db5.webp" style="width:auto;height:auto;" />
+        <img class="" src="https://bp.hikid.org/public/33280-e599f0952c188db5.webp" style="width:auto;height:auto;" />
       </div>
     </div>
   </div>

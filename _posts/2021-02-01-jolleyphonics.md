@@ -9,11 +9,11 @@ isTop: false
 ---
 
 <p><div>
-	<img src="/images/33280-e173658b12de5cc8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-e173658b12de5cc8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	</div>
 </p>
 <div>
-	<img src="/images/33280-512f4cb06e28ae9c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-512f4cb06e28ae9c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -27,7 +27,7 @@ isTop: false
 	1学习字母发音
 </p>
 <div>
-	<img src="/images/33280-3a09de0f9cbed7e7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3a09de0f9cbed7e7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -116,7 +116,7 @@ isTop: false
 	1.Finger Phonics Books 手指拼音书，类似家长用书，教师用书，7本。
 </p>
 <div>
-	<img src="/images/33280-ca767b412c8efcbb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ca767b412c8efcbb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -124,7 +124,7 @@ isTop: false
 	2.Jolly Phonics Work Books 7本练习册，类似学生用书，作业本。
 </p>
 <div>
-	<img src="/images/33280-05e8b453a30f13af.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-05e8b453a30f13af.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -135,7 +135,7 @@ isTop: false
 	Jolly phonics lyric songs是一本有关phonics发音的儿歌书，囊括了大部分phonics拼音。Jolly phonics lyric songs的儿歌书有配套Mp3音频。&nbsp;Jolly phonics lyric songs里面的儿歌非常简单，一般只有几句话，就这几短短的几句歌词，都不断重复突出某个Phonics发音规律，非常好记，而且非常有趣。
 </p>
 <div>
-	<img src="/images/33280-f5fe817d3195e0b0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-f5fe817d3195e0b0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -146,7 +146,7 @@ isTop: false
 	JOLLY的另一张英语拼读趣味发音歌曲的CD--《Jolly Jingles》1CD+1 PDF BOOK, 内含40首歌曲,这个不同于《Jolly Phonics Songs》
 </p>
 <div>
-	<img src="/images/33280-6380c29d0f5d7a8f.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-6380c29d0f5d7a8f.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -154,7 +154,7 @@ isTop: false
 	5.Jolly phonics word book (单词书，还有另外些类似word bank)
 </p>
 <div>
-	<img src="/images/33280-7a5bb40efc3e633d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-7a5bb40efc3e633d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

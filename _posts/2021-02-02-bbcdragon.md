@@ -15,7 +15,7 @@ isTop: false
 	说到恐龙，有这样一部恐龙的科普剧——《Andy's Dinosaur Adventure》（安迪的恐龙冒险），它在YouTube上竟然有着超过千万的播放量，可见有多火！
 </p>
 <div>
-	<img src="/images/33280-be4004b9756cdebe.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-be4004b9756cdebe.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -29,7 +29,7 @@ isTop: false
 	，把穿越、科技、挑战、好奇心、搞笑完美地糅合到了一起，难怪小朋友们都这么喜欢看呢！
 </p>
 <div>
-	<img src="/images/33280-68e3475b198823cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-68e3475b198823cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -37,7 +37,7 @@ isTop: false
 	从霸王龙、梁龙、到三角龙、异特龙，它们生活的时期、食性、外形特点等等，全从Andy的手腕手表中可以学到：
 </p>
 <div>
-	<img src="/images/33280-4418dc7db97021d0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4418dc7db97021d0.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -45,7 +45,7 @@ isTop: false
 	这部剧每集5~15分钟，虽然围绕着恐龙，但是却用轻松的科幻形式演绎，让小朋友看起来十分轻松，并不“可怕”！
 </p>
 <div>
-	<img src="/images/33280-3112bf76b4b8c236.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3112bf76b4b8c236.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -59,7 +59,7 @@ isTop: false
 	《安迪的恐龙冒险》
 </p>
 <div>
-	<img src="/images/33280-46cdd87728e765b9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-46cdd87728e765b9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -73,7 +73,7 @@ isTop: false
 	这一天，博物馆要举办一个大型恐龙特展，主要展出对象为成年梁龙的头骨。但是在展览还有15分钟开始时，哈蒂精心制作的喂恐龙的假蕨类道具被安迪给弄坏了！这可怎么办？
 </p>
 <div>
-	<img src="/images/33280-de0f67d6662a1470.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-de0f67d6662a1470.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -81,7 +81,7 @@ isTop: false
 	对了！博物馆里有个可以穿越的时钟，安迪想到可以回到梁龙生存的年代，找到巨型蕨类带回来就可以啦！于是他一一检查好设备并带上了自己的万能小背包，准备出发了。
 </p>
 <div>
-	<img src="/images/33280-3fdcd8095370f5cb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3fdcd8095370f5cb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -92,7 +92,7 @@ isTop: false
 	之后又遇到了一些翼手龙，有些曾经是世界上最大型的飞行动物。最后安迪终于遇到了成年梁龙，它的体型竟然有这么大！当然！在成年梁龙出没的附近肯定有巨型蕨类，聪明的安迪一路跟了过去。
 </p>
 <div>
-	<img src="/images/33280-555c8e8330e3acc1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-555c8e8330e3acc1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -103,7 +103,7 @@ isTop: false
 	怎么办呢？安迪从小背包中拿出了一个救生气球，刚好派上用场！安迪飞上了天空，却又遇到了一群翼手龙，这些恐龙要来戳破他的气球了！
 </p>
 <div>
-	<img src="/images/33280-3468c639875ee7f7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3468c639875ee7f7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -132,7 +132,7 @@ isTop: false
 	《安迪的史前冒险》
 </p>
 <div>
-	<img src="/images/33280-a886757e10363ab7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-a886757e10363ab7.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -143,7 +143,7 @@ isTop: false
 	这次他们要展览的是史前大型动物的脚印，利用投影仪将动物脚印投射在地上，能够使孩子们通过对比自己脚的大小来了解这些动物的脚到底有多大。
 </p>
 <div>
-	<img src="/images/33280-ff8f2768d30e2968.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ff8f2768d30e2968.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -157,7 +157,7 @@ isTop: false
 	这是亚洲的一部分，也是巨犀曾经生活过的地方。远远地，他看到了母犀和它的宝宝，但等他赶到时犀牛已经走了，而且这里比较干，无法获取完整的脚印。于是他继续寻找，还发现了数百万年前的肉食动物—两栖犬，就在这时，巨犀出现了！恰巧那是一片泥地，可以获得清晰的脚印。扫描完脚印，突然遇上了两只恐猪，他们在争夺地盘，一番争斗后，一只恐猪竟然转向了安迪！
 </p>
 <div>
-	<img src="/images/33280-f2cf8e3315fcaeba.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-f2cf8e3315fcaeba.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -165,7 +165,7 @@ isTop: false
 	安迪很聪明，爬上了有双层公交车大小的巨犀，因为它肯定不害怕恐猪，终于躲过了一劫！可是要怎么回到距离很远的时钟旁边呢？
 </p>
 <div>
-	<img src="/images/33280-fe604ee652943243.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-fe604ee652943243.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -173,7 +173,7 @@ isTop: false
 	安迪像变魔术一样，从背包里掏出了一架长梯，可长度远远不够，最后还是巨犀临门一脚把他送到了时钟面前，安迪赶紧穿越，终于赶上了皮克尔斯夫人的检查，真是捏一把汗！
 </p>
 <div>
-	<img src="/images/33280-38f06d9024377a42.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-38f06d9024377a42.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -187,7 +187,7 @@ isTop: false
 	<br />
 </p>
 <div>
-	<img src="/images/33280-acba74184df79e21.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-acba74184df79e21.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -195,7 +195,7 @@ isTop: false
 	这部动画片里，安迪到野生动物园工作啦，负责小动物们的照看和管理！同样，他的助手还是珍妮，负责控制中心，而上级则换成了哈蒙德先生。不同的是，他有一辆旅行冒险汽车，每次遇到紧急情况时，都能坐上他的汽车飞驰到世界各地找到解决办法。
 </p>
 <div>
-	<img src="/images/33280-4b380a0f10b6a346.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4b380a0f10b6a346.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -203,7 +203,7 @@ isTop: false
 	例如，到北美洲为即将到来的金花鼠找橡子；到非洲卡拉哈里沙漠找到狐獴，录下它们的警报声，依靠声音找回野生动物园中四散跑掉的狐獴；去野外观察小鲸头鹮怎么喝水，然后按照同样的方法给动物园中的小雏鸟喂水喝。真的好有爱呀！
 </p>
 <div>
-	<img src="/images/33280-e2f8707272321ea9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-e2f8707272321ea9.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -211,7 +211,7 @@ isTop: false
 	在这里，安迪为了不伤害小动物，可以变大变小，可以跟北极狐沟通。他会接近小动物，跟它们互动，尽显动物的可爱和友好，小朋友们一定会非常喜欢的！
 </p>
 <div>
-	<img src="/images/33280-bc513f0ef1858bed.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-bc513f0ef1858bed.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -225,7 +225,7 @@ isTop: false
 	<br />
 </p>
 <div>
-	<img src="/images/33280-3b40af861385fb7a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3b40af861385fb7a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -233,7 +233,7 @@ isTop: false
 	这次，安迪的搭档又换啦，工作也换到了皮克斯动物园，他的小伙伴是一个叫做基普的猫咪，它是一个发明家，其中最厉害的要数基普飞行器了，能够快速飞到自己想去的地方，即使是去南极看企鹅！
 </p>
 <div>
-	<img src="/images/33280-0872ee4b7a9ad8cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-0872ee4b7a9ad8cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -250,7 +250,7 @@ isTop: false
 	有的晒太阳，有的摩擦羽毛产生热量，鸟儿们也是各有妙计，在冰天雪地的南极，帝企鹅也有一套自己的办法。”于是他们乘着飞行器去往被冰雪覆盖的南极了！安迪缩小到了和帝企鹅一样的高度，他发现在帝企鹅的羽毛下面有一层很厚的脂肪，起到了保暖的作用，帝企鹅们也喜欢挤成一团，共同抵御寒冷，当然，他们这样做也是为了保护小企鹅。
 </p>
 <div>
-	<img src="/images/33280-adbb487642ba5c40.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-adbb487642ba5c40.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -258,7 +258,7 @@ isTop: false
 	因为大一点的帝企鹅都有厚厚的绒毛，它们嬉戏打闹能够自己抵抗。
 </p>
 <div>
-	<img src="/images/33280-ea3167875c047323.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ea3167875c047323.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

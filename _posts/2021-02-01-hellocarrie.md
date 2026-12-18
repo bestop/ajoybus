@@ -11,7 +11,7 @@ isTop: false
 	<br />
 </p>
 <div>
-	<img src="/images/33280-bf4291b9a453ea58.jpg" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-bf4291b9a453ea58.jpg" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -25,7 +25,7 @@ isTop: false
 	第一个部分是字母发音规则，26个视频；
 </p>
 <div>
-	<img src="/images/33280-6e4eede7bde454af.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-6e4eede7bde454af.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -36,17 +36,17 @@ isTop: false
 	第二部分是字母组合发音规则，24个视频；
 </p>
 <div>
-	<img src="/images/33280-4797af12c07bf16f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4797af12c07bf16f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-4797af12c07bf17f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4797af12c07bf17f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-4797af12c07bf18f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4797af12c07bf18f.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -63,12 +63,12 @@ isTop: false
 	全套视频已经准备好了，赶紧替孩子收藏吧！
 </p>
 <div>
-	<img src="/images/33280-81c804f85651714e.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-81c804f85651714e.gif" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-af9940c3daa77cd1.jpg" width="auto" height="auto" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-af9940c3daa77cd1.jpg" width="auto" height="auto" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

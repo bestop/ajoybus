@@ -8,7 +8,7 @@ feature: /post-images/2020-03-01-cartoonmaths.png
 isTop: false
 ---
 <p>
-	<img src="/images/33280-937047fe57d30ae9.png" /> 
+	<img src="https://bp.hikid.org/images/33280-937047fe57d30ae9.png" /> 
 </p>
 <p>
 	昨天在家长群里，一位小六学生的母亲一直在后悔当初在三年级的时候没有给孩子报奥数班。
@@ -33,7 +33,7 @@ isTop: false
 		<div class="image-container-fill">
 		</div>
 		<div class="image-view">
-			<img class="" src="/images/33280-d5fa0f0583fd2f01.png" style="width:auto;height:auto;" /> 
+			<img class="" src="https://bp.hikid.org/images/33280-d5fa0f0583fd2f01.png" style="width:auto;height:auto;" /> 
 		</div>
 	</div>
 </div>
@@ -63,7 +63,7 @@ isTop: false
 		<div class="image-container-fill">
 		</div>
 		<div class="image-view">
-			<img class="" src="/images/33280-f5a99b692942a086.png" style="width:auto;height:auto;" /> 
+			<img class="" src="https://bp.hikid.org/images/33280-f5a99b692942a086.png" style="width:auto;height:auto;" /> 
 		</div>
 	</div>
 </div>
@@ -80,8 +80,8 @@ isTop: false
 	为了更好、更快速地帮助大家提升数学思维，小编给大家找来一套奥数动画资源（共38集），以下是资源截图，赶紧替孩子收藏吧！
 </p>
 <p>
-	<img src="/images/33280-9c3572431a4ead2b.png" />
+	<img src="https://bp.hikid.org/images/33280-9c3572431a4ead2b.png" />
 </p>
 <p>
-	<img src="/images/33280-98e755cfae679075.png" />
+	<img src="https://bp.hikid.org/images/33280-98e755cfae679075.png" />
 </p>

@@ -26,32 +26,32 @@ isTop: false
 	部分资源截图如下
 </p>
 <div>
-	<img src="/images/33280-6ea5fb799552f07d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-6ea5fb799552f07d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-2458e2c690c2c699.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-2458e2c690c2c699.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-e48001da0eac9351.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-e48001da0eac9351.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-b188f832d2d251ab.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-b188f832d2d251ab.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-b4235c69e321c170.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-b4235c69e321c170.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-0789d6b3fe41162c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-0789d6b3fe41162c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

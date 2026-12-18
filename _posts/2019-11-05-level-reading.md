@@ -6,7 +6,7 @@ description:
 keywords: 英语, 绘本
 ---
 
-![JoyBus.TK](/public/fjyd.jpg) 
+![JoyBus.TK](https://bp.hikid.org/public/fjyd.jpg) 
 <p>
 	在英语学习方面，很多爸爸妈妈都会将绘本作为孩子英语启蒙的首选。除了绘本之外，分级读物也是一种很好的英语学习方式。
 </p>
@@ -245,5 +245,5 @@ stories则是带孩子通过经典故事做拓展阅读。这是一个完整的�
 </p>
 <p>
 相关资源获取，扫码关注微信公众号：<br>          
-<img src="/public/joybuswx.jpg"  alt="上欢乐巴士-JoyBus.TK" width="200"/>
+<img src="https://bp.hikid.org/public/joybuswx.jpg"  alt="上欢乐巴士-JoyBus.TK" width="200"/>
 </p>

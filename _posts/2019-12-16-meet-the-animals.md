@@ -6,7 +6,7 @@ description:
 keywords: 英语, 动画
 ---
 
-![JoyBus.TK](/public/meetanimals.jpg)
+![JoyBus.TK](https://bp.hikid.org/public/meetanimals.jpg)
 <p>
 	凶猛迅速的猎豹，狡猾的狐狸，牙齿锋利的鳄鱼...别以为只有在动物园才可以看到，little fox出品的Meet The Animals,
   以真实的图画，向小朋友们介绍大自然中的各种动物，其中包含Great White Shark、Mountain Gorilla 、 

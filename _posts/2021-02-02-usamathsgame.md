@@ -14,7 +14,7 @@ isTop: false
 	但是，我还是强烈推荐这套美国经典幼儿数学游戏教材！文末可免费领取。为什么呢？因为西方的教育方式很不同，比如知识的学习只占30%，对于知识运用的技巧才是重点，占了70%。西方更注重数学思维的培养，更胜于知识本身的掌握！与其灌输多少加减计算给孩子，不如教会孩子学会数学思维！3~6岁萌娃爸妈们快看过来~孩子的数学思维能力要从小开始锻炼，这有助于孩子在学龄前后的智力开发，并且可以直接影响孩子的数学学习能力。但是数学思维的培养一直是家长们感到非常痛苦的事，没有好的工具方法，做起来就比较吃力。因此我给大家扒了套针对3~6岁宝贝的图书：《美国经典幼儿数学游戏》
 </p>
 <div>
-	<img src="/images/33280-c19dca09bb4b4039.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-c19dca09bb4b4039.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -22,7 +22,7 @@ isTop: false
 	这套丛书通过丰富的彩色数学游戏、极富吸引力的主题，鼓励小朋友通过游戏去享受数学的美妙，书中每一个有趣的数学游戏不仅有利于小朋友理解数学中的数、图形和顺序的意义，更为小朋友提供了巧妙的逻辑推理方法，让他们在不知不觉间提高应用数学知识解决问题的能力，为小学学习打好基础。全套一共六册，分为：3~4岁、4~5岁、5~6岁、入学卷、基础卷、提高卷。
 </p>
 <div>
-	<img src="/images/33280-6e0e11ac7acb1a29.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-6e0e11ac7acb1a29.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -42,12 +42,12 @@ isTop: false
 	帮掌握10及10以内的基本运算；了解时间、长度等量的表示方法，能将基本运算运用于实际生活中。通过各种丰富有趣的问题对数学产生浓厚的兴趣，初步建立数学思维。
 </p>
 <div>
-	<img src="/images/33280-ab873cb450f42309.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-ab873cb450f42309.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-a2ad0e4627b3e410.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-a2ad0e4627b3e410.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -64,12 +64,12 @@ isTop: false
 	认识和熟悉更多的数，熟悉10以内的相关运算，掌握20以内的相关运算；通过量、图形的学习，进一步加强解决实际数学问题的能力，为升入小学打好基础。
 </p>
 <div>
-	<img src="/images/33280-e9dc718dd9683ffb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-e9dc718dd9683ffb.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-c5929ef51115566c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-c5929ef51115566c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

@@ -15,10 +15,10 @@ isTop: false
 	人民日报曾刊文，提醒父母要鼓励孩子根据兴趣进行大量阅读。
 </p>
 <p>
-	<img src="/images/33280-48d4cbe1d2cdb005.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-48d4cbe1d2cdb005.png" alt="图片" /> 
 </p>
 <p>
-	<img src="/images/33280-af0b6ed5b1fed9f1.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-af0b6ed5b1fed9f1.png" alt="图片" /> 
 </p>
 <p>
 	事实上，对中小学生尤其是小学生而言，“大量阅读”可不是一件课余时间锦上添花的事儿，而是实打实的学习需求！
@@ -27,7 +27,7 @@ isTop: false
 	人民日报的刊文究竟说了什么，为什么说“初中掉下的成绩，可能都是小学欠下的阅读账”？
 </p>
 <p>
-	<img src="/images/33280-d3cf75808b370ba6.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-d3cf75808b370ba6.png" alt="图片" /> 
 </p>
 <p>
 	藏书多，读书少？你家有这种情况吗？
@@ -45,11 +45,11 @@ isTop: false
 	对于这个问题，我的看法是，把选择权交给孩子，孩子喜欢读什么就读什么，只要符合孩子的年龄层。
 </p>
 <p>
-	<img src="/images/33280-dd467d6d5fa80544.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-dd467d6d5fa80544.png" alt="图片" /> 
 </p>
 <br />
 <p>
-	<img src="/images/33280-abeb957f721fd126.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-abeb957f721fd126.png" alt="图片" /> 
 </p>
 <p>
 	把选书权交给孩子吧
@@ -67,7 +67,7 @@ isTop: false
 	更何况，所谓父母为孩子挑选图书，如今已经沦为根据销量排名和网站评论买书的“跟风”，未必就真的适合孩子。
 </p>
 <p>
-	<img src="/images/33280-6ba238a0df5a6f8e.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-6ba238a0df5a6f8e.png" alt="图片" /> 
 </p>
 <p>
 	培养专注的阅读习惯最重要
@@ -94,10 +94,10 @@ isTop: false
 	完完整整读完一本书所带来的成就感也会使孩子更加自信，不会因书太厚而产生畏惧感。
 </p>
 <p>
-	<img src="/images/33280-2f6fd091836ae468.png" alt="图片" /> 
+	<img src="https://bp.hikid.org/images/33280-2f6fd091836ae468.png" alt="图片" /> 
 </p>
 <p>
-	<img src="/images/33280-1d71d4748106d6b8.png" /> 
+	<img src="https://bp.hikid.org/images/33280-1d71d4748106d6b8.png" /> 
 </p>
 <p>
 	“量”比“质”重要
@@ -130,7 +130,7 @@ isTop: false
 	读书，还是要任性一点儿的。
 </p>
 <p>
-	<img src="/images/33280-8cd43809d642f3c3.png" /> 
+	<img src="https://bp.hikid.org/images/33280-8cd43809d642f3c3.png" /> 
 </p>
 <p>
 	小学的重点不在成绩，而在阅读
@@ -151,7 +151,7 @@ isTop: false
 	第二是阅读量的累计，没有量的累积，就没有质的提升。
 </p>
 <p>
-	<img src="/images/33280-dd367f2552e2445b.png" /> 
+	<img src="https://bp.hikid.org/images/33280-dd367f2552e2445b.png" /> 
 </p>
 <p>
 	看看阅读有多重要！
@@ -160,10 +160,10 @@ isTop: false
 	要知道，不论男孩女孩，不论穷养富养，对孩子的书架，请一定舍得投资。
 </p>
 <p>
-	<img src="/images/33280-f226e269d98a28d7.png" /> 
+	<img src="https://bp.hikid.org/images/33280-f226e269d98a28d7.png" /> 
 </p>
 <p>
-	<img src="/images/33280-b6121e17edab5392.png" /> 
+	<img src="https://bp.hikid.org/images/33280-b6121e17edab5392.png" /> 
 </p>
 <p>
 	小学欠下的阅读账，早晚会暴露
@@ -196,30 +196,30 @@ isTop: false
 	文末有全套电子书下载方式
 </p>
 <p>
-	<img src="/images/33280-d8427cb19b15e4c2.png" /> 
+	<img src="https://bp.hikid.org/images/33280-d8427cb19b15e4c2.png" /> 
 </p>
 <p>
-	<img src="/images/33280-96623066a9073631.png" /> 
+	<img src="https://bp.hikid.org/images/33280-96623066a9073631.png" /> 
 </p>
 <p>
-	<img src="/images/33280-a7fb94c3771cde80.png" /> 
+	<img src="https://bp.hikid.org/images/33280-a7fb94c3771cde80.png" /> 
 </p>
 <p>
-	<img src="/images/33280-cc289714f87a192c.png" /> 
+	<img src="https://bp.hikid.org/images/33280-cc289714f87a192c.png" /> 
 </p>
 <p>
-	<img src="/images/33280-21d5cf4e56be430b.png" /> 
+	<img src="https://bp.hikid.org/images/33280-21d5cf4e56be430b.png" /> 
 </p>
 <p>
-	<img src="/images/33280-d2fd2f948aaf95d9.png" /> 
+	<img src="https://bp.hikid.org/images/33280-d2fd2f948aaf95d9.png" /> 
 </p>
 <p>
-	<img src="/images/33280-944647fdae465e9f.png" /> 
+	<img src="https://bp.hikid.org/images/33280-944647fdae465e9f.png" /> 
 </p>
 <p>
-	<img src="/images/33280-38f4a2d58b1020e7.png" /> 
+	<img src="https://bp.hikid.org/images/33280-38f4a2d58b1020e7.png" /> 
 </p>
 <p>
-	<img src="/images/33280-0fc2de3b036866c2.png" /> 
+	<img src="https://bp.hikid.org/images/33280-0fc2de3b036866c2.png" /> 
 </p>
 

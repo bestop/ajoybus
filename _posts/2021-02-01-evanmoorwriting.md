@@ -65,7 +65,7 @@ isTop: false
 	所以，今天给大家分享一套专门训练写作6大要素的练习册&nbsp;Daily 6-Trait Writing&nbsp;。
 </p>
 <div>
-	<img src="/images/33280-0418c354a38675ae.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-0418c354a38675ae.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -73,12 +73,12 @@ isTop: false
 	这套练习共6册，每册包含25周，5单元，每个单元都有5周的训练，这些训练都是按照以下几个要素进行设计的：思想(ideas)、组织(organization)、选词(word choice)、句子流利性(sentence fluency)、还有观点(voice)，详情看目录：
 </p>
 <div>
-	<img src="/images/33280-8a3f88d34d6ae4a8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-8a3f88d34d6ae4a8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-201ed6d00bdb9f0a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-201ed6d00bdb9f0a.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -86,12 +86,12 @@ isTop: false
 	可以按照顺序进行系统训练，或者根据孩子的情况选择其中几个内容进行针对性训练，每次做完训练，家长可以按照以下标准打分：
 </p>
 <div>
-	<img src="/images/33280-2cb1f4e04da28e7d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-2cb1f4e04da28e7d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-a29eab2f8a5abbc1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-a29eab2f8a5abbc1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -105,7 +105,7 @@ isTop: false
 	可以让读者看到文章时说：哇，我怎么都没想到呢？&nbsp;要是没有好想法，读者会觉得很无聊的！
 </p>
 <div>
-	<img src="/images/33280-afdc6f2da78cd35f.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-afdc6f2da78cd35f.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -125,7 +125,7 @@ isTop: false
 	语法规则：比如动物名字、宠物名称都要首字母大写。让孩子在图片上指出宠物名字，并且把大写的首字母圈出来。
 </p>
 <div>
-	<img src="/images/33280-a2a28d667ddbd4ba.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-a2a28d667ddbd4ba.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -139,7 +139,7 @@ isTop: false
 	完成训练后，家长或者根据以下评分标准给孩子的表现打分。
 </p>
 <div>
-	<img src="/images/33280-232cb95d86b4c439.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-232cb95d86b4c439.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -150,7 +150,7 @@ isTop: false
 	小编已经准备好G2-G6的高清PDF送给大家，赶紧领取并打印出来给孩子练习吧！
 </p>
 <div>
-	<img src="/images/33280-209a3444c4ba29d2.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-209a3444c4ba29d2.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

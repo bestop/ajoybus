@@ -11,7 +11,7 @@ isTop: false
 	谈到了私校的收费情况，有说十几万的，还有说几十万，这么贵的学费，娃每天都在学习些什么？
 </p>
 <div>
-	<img src="/images/33280-03216b05556ee2a8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-03216b05556ee2a8.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -25,7 +25,7 @@ isTop: false
 	，为更高阶的科学学习做好充分的认知准备，重点绝非计算、做题。此外，学科不会彼此分离，生物、物理、化学，都在一本教科书里，方便孩子“融会贯通”，把自然规律作为一个整体去理解。相比之下，很长时间以来，我们的小学课程，比起语数外，科学是“副科”，主要是学一些自然常识。进了中学以后，物理、化学、生物分别“呼啸而来”，孩子们一下子被大量的概念、定义、公式“淹没”，接着就是做题，难、难、难...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-942510bc46b03e96.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-942510bc46b03e96.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -63,7 +63,7 @@ isTop: false
 	在提问、探究的过程中去学习。
 </p>
 <div>
-	<img src="/images/33280-6f75a42a5486f0e6.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-6f75a42a5486f0e6.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -84,7 +84,7 @@ isTop: false
 	科学探究，从提问和质疑开始，引导孩子去思考，去实践，去找证据，去发现，去阐释 ...&nbsp;在这个不断循环前进的过程中，理解概念，解决问题。
 </p>
 <div>
-	<img src="/images/33280-733069bbdd5acd4c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-733069bbdd5acd4c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -92,7 +92,7 @@ isTop: false
 	如，三年级的物理课“Materials”（物质属性），其中讲到“磁力”。从提问出发（怎么看出来一样东西是否有磁性？）...
 </p>
 <div>
-	<img src="/images/33280-730a10717fe41f5d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-730a10717fe41f5d.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -106,7 +106,7 @@ isTop: false
 	- 磁力定律。
 </p>
 <div>
-	<img src="/images/33280-470b2850003ab957.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-470b2850003ab957.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -114,7 +114,7 @@ isTop: false
 	然后，理解在生活场景中“磁力定律”的实际应用&nbsp;...
 </p>
 <div>
-	<img src="/images/33280-e6fedd42dd17b1cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-e6fedd42dd17b1cc.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -122,7 +122,7 @@ isTop: false
 	并尝试用这个“定律”去创造、发明新事物 ...
 </p>
 <div>
-	<img src="/images/33280-8119df5e1e6838e1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-8119df5e1e6838e1.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -157,12 +157,12 @@ isTop: false
 	&nbsp;4 strands, 6 stages
 </p>
 <div>
-	<img src="/images/33280-86858eea5a32e068.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-86858eea5a32e068.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
 <div>
-	<img src="/images/33280-7e273054c8463519.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-7e273054c8463519.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -170,7 +170,7 @@ isTop: false
 	以6年级教材为例，感受一下学习内容。首先，是科学探究方法，具体的应用体现在每个章节、每个单元里 ...
 </p>
 <div>
-	<img src="/images/33280-443d88a793e90055.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-443d88a793e90055.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -178,7 +178,7 @@ isTop: false
 	生物学，理解人体器官和运行机制 ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-4450f0c385e2cea4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-4450f0c385e2cea4.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -186,7 +186,7 @@ isTop: false
 	化学，物质形态的变化，了解可逆和不可逆反应 ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-505eb338a7032721.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-505eb338a7032721.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -194,7 +194,7 @@ isTop: false
 	生物学，自然界中的“食物链” ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-0a08630469782b9c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-0a08630469782b9c.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -202,7 +202,7 @@ isTop: false
 	物理学，电学，导体和绝缘体 ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-3cd8ba3195534dbf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-3cd8ba3195534dbf.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -210,7 +210,7 @@ isTop: false
 	生物学，地球环境问题 ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-b128fac193833099.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-b128fac193833099.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -218,7 +218,7 @@ isTop: false
 	物理学，质量和重量 ...&nbsp;
 </p>
 <div>
-	<img src="/images/33280-b493ede6f97e1195.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-b493ede6f97e1195.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>
@@ -232,7 +232,7 @@ isTop: false
 	第一，从生活实践出发，理解科学概念，对科学产生进一步探究的兴趣，为中学阶段的科学学习打下坚实基础。第二，熟悉无比重要的“科学探究方法”，掌握其中的技能，形成运用习惯。整个过程有观察，有思考，有实验，有结论。这样的科学探究过程，对娃来说，可以说“收获满满”！全套高清可打印电子版已经为大家准备好了，各位爸爸妈妈千万不要错过了！
 </p>
 <div>
-	<img src="/images/33280-99d55d1e4f015227.png" width="null" height="null" style="width:auto;height:auto;" /><br />
+	<img src="https://bp.hikid.org/images/33280-99d55d1e4f015227.png" width="null" height="null" style="width:auto;height:auto;" /><br />
 	<div>
 	</div>
 </div>

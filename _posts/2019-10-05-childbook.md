@@ -6,7 +6,7 @@ description:
 keywords: 英语, 绘本
 ---
 
-![英语启蒙书单_JoyBus.TK](/public/list3.jpg)
+![英语启蒙书单_JoyBus.TK](https://bp.hikid.org/public/list3.jpg)
 <p>
 	<span style="font-size:18px;background-color:white;">导读：</span>
 </p>
@@ -585,5 +585,5 @@ keywords: 英语, 绘本
 </p>
 <p>
 相关资源获取，扫码关注微信公众号：<br>          
-<img src="/public/joybuswx.jpg"  alt="上欢乐巴士-JoyBus.TK" width="200"/>
+<img src="https://bp.hikid.org/public/joybuswx.jpg"  alt="上欢乐巴士-JoyBus.TK" width="200"/>
 </p>

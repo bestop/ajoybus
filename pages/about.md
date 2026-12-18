@@ -12,7 +12,7 @@ permalink: /about/
 欢迎来到童学启蒙亲子社区，亲子经验交流，学习资源分享。   
 愿在宝宝的成长路上，我们共同前行！   
 
-![童学启蒙](/public/banner/hk.jpg)    
+![童学启蒙](https://bp.hikid.org/public/banner/hk.jpg)    
 
 ### 👨‍💻本站宗旨   
 
@@ -40,7 +40,7 @@ permalink: /about/
 
 教育不是注满一桶水,而是点燃一把火！每个孩子都是待绽放的星辰，而家长就是托举他们的第一双手‌。
 
-![公众号：童学启蒙](/public/banner/gzh.jpg)  ![微信号：hikidvip](/public/banner/wxh.jpg)  
+![公众号：童学启蒙](https://bp.hikid.org/public/banner/gzh.jpg)  ![微信号：hikidvip](https://bp.hikid.org/public/banner/wxh.jpg)  
 本站分享资源均通过网络等公共合法渠道获得，版权属于出版机构或原作者。
 本资源为电子载体，传播分享仅限于家庭使用或交流心得、参考和辅助购买决策，
 不得以任何理由在商业行为中使用，如有侵权请提供相关证明文件通知删除。
