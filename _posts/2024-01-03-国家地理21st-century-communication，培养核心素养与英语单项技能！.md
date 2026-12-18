@@ -2,6 +2,7 @@
 title: "国家地理21st Century Communication，培养核心素养与英语单项技能！！"
 date: 2024-01-03 16:23:31
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/01/03/国家地理21st-century-communication，培养核心素养与英语单项技能！/
 layout: post

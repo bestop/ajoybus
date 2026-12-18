@@ -2,6 +2,7 @@
 title: "培生中学英语教材Pearson Focus~告别枯燥学习"
 date: 2025-10-15 14:16:17
 tags: [原版教材]
+categories: [原版教材]
 published: true
 permalink: /2025/10/15/培生中学英语教材pearson-focus告别枯燥学习/
 layout: post

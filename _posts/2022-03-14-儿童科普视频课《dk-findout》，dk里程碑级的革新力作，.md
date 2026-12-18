@@ -2,6 +2,7 @@
 title: "儿童科普视频课《DK findout》，DK里程碑级的革新力作，英国图书馆的标配！"
 date: 2022-03-14 11:36:48
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/03/14/儿童科普视频课《dk-findout》，dk里程碑级的革新力作，/
 layout: post

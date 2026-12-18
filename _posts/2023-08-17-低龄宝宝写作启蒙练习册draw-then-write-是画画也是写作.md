@@ -2,6 +2,7 @@
 title: "低龄宝宝写作启蒙练习册~Draw then Write 是画画也是写作"
 date: 2023-08-17 11:43:14
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2023/08/17/低龄宝宝写作启蒙练习册draw-then-write-是画画也是写作/
 layout: post

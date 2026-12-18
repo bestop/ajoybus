@@ -2,6 +2,7 @@
 title: "香港朗文自然拼读Phonics Fun，引领孩子步入英语发音的奇妙世界"
 date: 2024-01-19 15:06:53
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/01/19/香港朗文自然拼读phonics-fun，引领孩子步入英语发音的奇/
 layout: post

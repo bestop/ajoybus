@@ -2,6 +2,7 @@
 title: "美国原版幼儿教材Midisaurus English 米迪英语"
 date: 2022-04-13 12:23:53
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/04/13/美国原版幼儿教材midisaurus-english-米迪英语/
 layout: post

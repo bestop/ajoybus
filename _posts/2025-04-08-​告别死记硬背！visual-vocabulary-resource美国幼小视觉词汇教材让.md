@@ -2,6 +2,7 @@
 title: "​告别死记硬背！Visual Vocabulary Resource美国幼小视觉词汇教材让记忆更轻松"
 date: 2025-04-08 11:39:13
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/04/08/​告别死记硬背！visual-vocabulary-resource美国幼小视觉词汇教材让/
 layout: post

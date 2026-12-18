@@ -2,6 +2,7 @@
 title: "广受好评的自然拼读入门练习册 Evan Moor Basic Phonics Skills"
 date: 2023-02-10 18:25:21
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2023/02/10/广受好评的自然拼读入门练习册-evan-moor-basic-phonics-skills/
 layout: post

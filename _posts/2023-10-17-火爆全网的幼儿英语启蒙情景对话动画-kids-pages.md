@@ -2,6 +2,7 @@
 title: "火爆全网的幼儿英语启蒙情景对话动画 Kids Pages"
 date: 2023-10-17 11:18:23
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/10/17/火爆全网的幼儿英语启蒙情景对话动画-kids-pages/
 layout: post

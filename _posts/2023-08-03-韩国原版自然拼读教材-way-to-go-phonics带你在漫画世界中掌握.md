@@ -2,6 +2,7 @@
 title: "韩国原版自然拼读教材 Way to go phonics~带你在漫画世界中掌握自拼"
 date: 2023-08-03 08:20:44
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/08/03/韩国原版自然拼读教材-way-to-go-phonics带你在漫画世界中掌握/
 layout: post

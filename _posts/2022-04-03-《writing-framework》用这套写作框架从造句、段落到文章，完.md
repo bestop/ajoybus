@@ -2,6 +2,7 @@
 title: "《Writing Framework》用这套写作框架,从造句、段落到文章，完美解决英文写作"
 date: 2022-04-03 16:35:03
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/04/03/《writing-framework》用这套写作框架从造句、段落到文章，完/
 layout: post

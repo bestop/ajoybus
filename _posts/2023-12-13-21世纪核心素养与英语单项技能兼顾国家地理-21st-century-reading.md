@@ -2,6 +2,7 @@
 title: "21世纪核心素养与英语单项技能兼顾~国家地理 21st Century Reading"
 date: 2023-12-13 15:14:15
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/12/13/21世纪核心素养与英语单项技能兼顾国家地理-21st-century-reading/
 layout: post

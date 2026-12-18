@@ -2,6 +2,7 @@
 title: '风靡英国的儿童自然拼读Jolly Phonics系列'
 date: 2021-02-01 10:43:43
 tags: [英语启蒙,自然拼读]
+categories: [英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-jolleyphonics.png

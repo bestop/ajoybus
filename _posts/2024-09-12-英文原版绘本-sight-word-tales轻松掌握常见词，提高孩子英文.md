@@ -2,6 +2,7 @@
 title: "英文原版绘本 Sight Word Tales~轻松掌握常见词，提高孩子英文力"
 date: 2024-09-12 11:48:42
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/09/12/英文原版绘本-sight-word-tales轻松掌握常见词，提高孩子英文/
 layout: post

@@ -2,6 +2,7 @@
 title: "稀缺资源 I 新加坡数学英文练习册《Singapore Math》"
 date: 2022-12-29 10:39:00
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2022/12/29/稀缺资源-i-新加坡数学英文练习册《singapore-math》/
 layout: post

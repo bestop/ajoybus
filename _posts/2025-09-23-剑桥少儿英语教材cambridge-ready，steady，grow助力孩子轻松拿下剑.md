@@ -2,6 +2,7 @@
 title: "剑桥少儿英语教材Cambridge Ready，Steady，Grow~助力孩子轻松拿下剑桥少儿英语"
 date: 2025-09-23 13:09:39
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/09/23/剑桥少儿英语教材cambridge-ready，steady，grow助力孩子轻松拿下剑/
 layout: post

@@ -2,6 +2,7 @@
 title: "剑桥最新官方备考KET教材Compact Key for Schools，听说读写一套搞定！"
 date: 2023-05-26 11:52:28
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/05/26/剑桥最新官方备考ket教材compact-key-for-schools，听说读写一套搞定/
 layout: post

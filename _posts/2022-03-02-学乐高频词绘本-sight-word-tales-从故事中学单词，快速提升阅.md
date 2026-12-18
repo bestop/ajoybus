@@ -2,6 +2,7 @@
 title: "学乐高频词绘本 Sight Word Tales ~从故事中学单词，快速提升阅读能力"
 date: 2022-03-02 16:02:16
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/03/02/学乐高频词绘本-sight-word-tales-从故事中学单词，快速提升阅/
 layout: post

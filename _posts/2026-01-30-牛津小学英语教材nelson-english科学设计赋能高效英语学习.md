@@ -2,6 +2,7 @@
 title: "牛津小学英语教材Nelson English~科学设计赋能高效英语学习"
 date: 2026-01-30 14:42:52
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2026/01/30/牛津小学英语教材nelson-english科学设计赋能高效英语学习/
 layout: post

@@ -2,6 +2,7 @@
 title: "加州原版数学教材 McGraw-Hill California Math Triumphs"
 date: 2024-09-23 15:44:50
 tags: [原版教材, 数理思维]
+categories: [原版教材, 数理思维]
 published: true
 permalink: /2024/09/23/加州原版数学教材-mcgraw-hill-california-math-triumphs/
 layout: post

@@ -2,6 +2,7 @@
 title: "朗文培生少儿英语培训教材 kids corner"
 date: 2022-02-13 10:09:18
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/13/朗文培生少儿英语培训教材-kids-corner/
 layout: post

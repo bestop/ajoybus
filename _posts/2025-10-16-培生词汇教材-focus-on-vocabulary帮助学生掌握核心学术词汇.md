@@ -2,6 +2,7 @@
 title: "培生词汇教材 Focus on Vocabulary~帮助学生掌握核心学术词汇"
 date: 2025-10-16 10:10:59
 tags: [原版教材]
+categories: [原版教材]
 published: true
 permalink: /2025/10/16/培生词汇教材-focus-on-vocabulary帮助学生掌握核心学术词汇/
 layout: post

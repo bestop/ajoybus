@@ -2,6 +2,7 @@
 title: "充满童趣的自然拼读漫画书 Sounds Like Reading~押韵诗绘本全八册"
 date: 2024-07-03 11:48:20
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/07/03/充满童趣的自然拼读漫画书-sounds-like-reading押韵诗绘本全八/
 layout: post

@@ -2,6 +2,7 @@
 title: "最适合小学生的口语教材Speaking Time，名校机构演讲训练都用它"
 date: 2022-09-23 15:57:52
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/09/23/最适合小学生的口语教材speaking-time，名校机构演讲训练/
 layout: post

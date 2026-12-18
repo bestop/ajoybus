@@ -2,6 +2,7 @@
 title: "风靡全球的朗文自然拼读教材 Smart Phonics"
 date: 2022-03-19 11:58:44
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/03/19/风靡全球的朗文自然拼读教材-smart-phonics/
 layout: post

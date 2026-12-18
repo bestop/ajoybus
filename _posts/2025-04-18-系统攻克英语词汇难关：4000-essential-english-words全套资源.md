@@ -2,6 +2,7 @@
 title: "系统攻克英语词汇难关：4000 Essential English Words全套资源"
 date: 2025-04-18 16:19:03
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/04/18/系统攻克英语词汇难关：4000-essential-english-words全套资源/
 layout: post

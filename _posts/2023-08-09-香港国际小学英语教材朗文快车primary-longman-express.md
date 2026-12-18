@@ -2,6 +2,7 @@
 title: "香港国际小学英语教材~朗文快车Primary Longman Express"
 date: 2023-08-09 15:13:59
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/08/09/香港国际小学英语教材朗文快车primary-longman-express/
 layout: post

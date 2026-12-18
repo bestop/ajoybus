@@ -2,6 +2,7 @@
 title: "超赞的温暖治愈系情商启蒙绘本 Pip and Posy"
 date: 2025-12-05 15:45:41
 tags: [绘本童谣]
+categories: [绘本童谣]
 published: true
 permalink: /2025/12/05/超赞的温暖治愈系情商启蒙绘本-pip-and-posy/
 layout: post

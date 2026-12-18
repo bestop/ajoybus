@@ -2,6 +2,7 @@
 title: "美国小学生都爱看的漫画章节《The Bad Guys 》坏家伙系列"
 date: 2022-04-15 22:47:06
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/04/15/美国小学生都爱看的漫画章节《the-bad-guys-》坏家伙系列/
 layout: post

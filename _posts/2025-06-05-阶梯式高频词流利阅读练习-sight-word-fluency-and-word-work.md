@@ -2,6 +2,7 @@
 title: "阶梯式高频词流利阅读练习 Sight Word Fluency and Word Work"
 date: 2025-06-05 15:57:53
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/06/05/阶梯式高频词流利阅读练习-sight-word-fluency-and-word-work/
 layout: post

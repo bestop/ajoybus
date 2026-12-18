@@ -2,6 +2,7 @@
 title: "英文书写入门全年练习纸 Hand Writing Practice Book"
 date: 2023-08-05 11:35:16
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/08/05/英文书写入门全年练习纸-hand-writing-practice-book/
 layout: post

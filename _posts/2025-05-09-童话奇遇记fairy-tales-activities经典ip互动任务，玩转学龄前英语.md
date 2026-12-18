@@ -2,6 +2,7 @@
 title: "童话奇遇记Fairy Tales Activities~经典IP+互动任务，玩转学龄前英语启蒙！"
 date: 2025-05-09 14:34:55
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/05/09/童话奇遇记fairy-tales-activities经典ip互动任务，玩转学龄前英语/
 layout: post

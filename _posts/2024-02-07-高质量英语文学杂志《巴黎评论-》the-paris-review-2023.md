@@ -2,6 +2,7 @@
 title: "高质量英语文学杂志《巴黎评论 》The Paris Review 2023"
 date: 2024-02-07 14:49:07
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/02/07/高质量英语文学杂志《巴黎评论-》the-paris-review-2023/
 layout: post

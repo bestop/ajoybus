@@ -2,6 +2,7 @@
 title: "风靡英国的儿童自然拼读~丽声快乐自然拼读Jolly Phonics"
 date: 2023-08-16 16:00:35
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/08/16/风靡英国的儿童自然拼读丽声快乐自然拼读jolly-phonics/
 layout: post

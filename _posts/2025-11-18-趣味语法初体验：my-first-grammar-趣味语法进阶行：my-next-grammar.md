@@ -2,6 +2,7 @@
 title: "趣味语法初体验：My First Grammar &#038; 趣味语法进阶行：My Next Grammar"
 date: 2025-11-18 13:08:25
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/11/18/趣味语法初体验：my-first-grammar-趣味语法进阶行：my-next-grammar/
 layout: post

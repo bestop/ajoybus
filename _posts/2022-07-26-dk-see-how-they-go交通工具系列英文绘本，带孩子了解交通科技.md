@@ -2,6 +2,7 @@
 title: "DK See How They Go交通工具系列英文绘本，带孩子了解交通科技的发展史"
 date: 2022-07-26 16:19:29
 tags: [文体科普]
+categories: [文体科普]
 published: true
 permalink: /2022/07/26/dk-see-how-they-go交通工具系列英文绘本，带孩子了解交通科技/
 layout: post

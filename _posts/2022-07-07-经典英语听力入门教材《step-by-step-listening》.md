@@ -2,6 +2,7 @@
 title: "经典英语听力入门教材《Step by Step Listening》"
 date: 2022-07-07 15:48:50
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/07/07/经典英语听力入门教材《step-by-step-listening》/
 layout: post

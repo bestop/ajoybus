@@ -2,6 +2,7 @@
 title: "加州新版科学教材 Science A Closer Look~点燃孩子对科学的好奇与热爱"
 date: 2024-07-09 10:56:37
 tags: [原版教材, 文体科普]
+categories: [原版教材, 文体科普]
 published: true
 permalink: /2024/07/09/加州新版科学教材-science-a-closer-look点燃孩子对科学的好奇与/
 layout: post

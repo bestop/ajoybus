@@ -2,6 +2,7 @@
 title: "稀缺资源|香港朗文小学英语 Primary Longman Express"
 date: 2022-02-16 12:33:54
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/16/稀缺资源香港朗文小学英语-primary-longman-express/
 layout: post

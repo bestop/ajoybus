@@ -2,6 +2,7 @@
 title: "少儿英语口语教材 Easy talking trinity（含教材+练习册+音频）"
 date: 2023-11-22 18:09:54
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/11/22/少儿英语口语教材-easy-talking-trinity（含教材练习册音频）/
 layout: post

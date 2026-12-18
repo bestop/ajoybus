@@ -2,6 +2,7 @@
 title: '《美国经典幼儿数学游戏》，放飞牛娃数学思维'
 date: 2021-02-02 10:43:43
 tags: [英语启蒙,数理思维]
+categories: [英语启蒙, 数理思维]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-usamathsgame.png

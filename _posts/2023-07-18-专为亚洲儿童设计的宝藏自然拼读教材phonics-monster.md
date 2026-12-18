@@ -2,6 +2,7 @@
 title: "专为亚洲儿童设计的宝藏自然拼读教材~Phonics Monster"
 date: 2023-07-18 14:20:58
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/07/18/专为亚洲儿童设计的宝藏自然拼读教材phonics-monster/
 layout: post

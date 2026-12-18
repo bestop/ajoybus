@@ -2,6 +2,7 @@
 title: "迷你阅读小书 Reading comprehension mini-books~让娃主动开口读英语"
 date: 2026-06-11 16:26:15
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2026/06/11/迷你阅读小书-reading-comprehension-mini-books让娃主动开口读英语/
 layout: post

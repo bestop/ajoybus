@@ -2,6 +2,7 @@
 title: "风靡全美的阅读理解练习册 Reading for Every Child Comprehension，让孩子阅读能力轻松up！"
 date: 2023-07-06 11:31:44
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/07/06/风靡全美的阅读理解练习册-reading-for-every-child-comprehension，让孩子阅读/
 layout: post

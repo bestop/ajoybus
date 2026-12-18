@@ -2,6 +2,7 @@
 title: "美国最畅销的写作训练册 Spectrum Writing"
 date: 2022-04-23 16:26:55
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/04/23/美国最畅销的写作训练册-spectrum-writing/
 layout: post

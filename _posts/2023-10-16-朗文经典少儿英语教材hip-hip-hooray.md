@@ -2,6 +2,7 @@
 title: "朗文经典少儿英语教材Hip Hip Hooray!"
 date: 2023-10-16 13:06:59
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/10/16/朗文经典少儿英语教材hip-hip-hooray/
 layout: post

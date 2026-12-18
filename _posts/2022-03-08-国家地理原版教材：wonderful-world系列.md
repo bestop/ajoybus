@@ -2,6 +2,7 @@
 title: "国家地理原版教材：Wonderful World系列"
 date: 2022-03-08 15:42:04
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/08/国家地理原版教材：wonderful-world系列/
 layout: post

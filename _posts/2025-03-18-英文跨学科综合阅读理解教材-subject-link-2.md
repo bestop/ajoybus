@@ -2,6 +2,7 @@
 title: "英文跨学科综合阅读理解教材 Subject Link"
 date: 2025-03-18 09:59:09
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/03/18/英文跨学科综合阅读理解教材-subject-link-2/
 layout: post

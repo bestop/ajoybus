@@ -2,6 +2,7 @@
 title: "牛津英语教材Oxford Discover Futures~让孩子用英语思考世界，赢在未来！"
 date: 2025-10-10 14:33:15
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/10/10/牛津英语教材oxford-discover-futures让孩子用英语思考世界，赢在/
 layout: post

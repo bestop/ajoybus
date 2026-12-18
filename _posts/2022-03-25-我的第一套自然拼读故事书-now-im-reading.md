@@ -2,6 +2,7 @@
 title: "我的第一套自然拼读故事书 Now I&#8217;m Reading"
 date: 2022-03-25 12:31:23
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/25/我的第一套自然拼读故事书-now-im-reading/
 layout: post

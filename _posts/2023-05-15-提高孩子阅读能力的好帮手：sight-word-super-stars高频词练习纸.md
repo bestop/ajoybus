@@ -2,6 +2,7 @@
 title: "提高孩子阅读能力的好帮手：Sight Word Super Stars高频词练习纸"
 date: 2023-05-15 14:32:52
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/05/15/提高孩子阅读能力的好帮手：sight-word-super-stars高频词练习纸/
 layout: post

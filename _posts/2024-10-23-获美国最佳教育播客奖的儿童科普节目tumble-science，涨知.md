@@ -2,6 +2,7 @@
 title: "获美国最佳教育播客奖的儿童科普节目~Tumble Science，涨知识+练听力！"
 date: 2024-10-23 16:24:11
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/10/23/获美国最佳教育播客奖的儿童科普节目tumble-science，涨知/
 layout: post

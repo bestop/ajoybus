@@ -2,6 +2,7 @@
 title: "原版数学启蒙分级绘本Math Start~在故事中理解数学"
 date: 2024-07-19 10:32:46
 tags: [原版教材, 数理思维, 绘本童谣]
+categories: [原版教材, 数理思维, 绘本童谣]
 published: true
 permalink: /2024/07/19/原版数学启蒙分级绘本math-start在故事中理解数学/
 layout: post

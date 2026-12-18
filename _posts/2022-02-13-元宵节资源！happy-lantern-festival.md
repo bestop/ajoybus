@@ -2,6 +2,7 @@
 title: "元宵节资源！Happy Lantern Festival"
 date: 2022-02-13 17:59:19
 tags: [国学启蒙]
+categories: [国学启蒙]
 published: true
 permalink: /2022/02/13/元宵节资源！happy-lantern-festival/
 layout: post

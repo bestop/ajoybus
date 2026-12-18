@@ -2,6 +2,7 @@
 title: "有趣又有料的新东方精选英语经典小说系列 Password Readers"
 date: 2023-07-17 14:24:38
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/07/17/有趣又有料的新东方精选英语经典小说系列-password-readers/
 layout: post

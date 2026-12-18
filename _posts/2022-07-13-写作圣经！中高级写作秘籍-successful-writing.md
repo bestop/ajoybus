@@ -2,6 +2,7 @@
 title: "写作圣经！中高级写作秘籍 Successful writing"
 date: 2022-07-13 16:38:55
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/07/13/写作圣经！中高级写作秘籍-successful-writing/
 layout: post

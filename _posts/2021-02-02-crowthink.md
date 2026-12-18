@@ -2,6 +2,7 @@
 title: '《像乌鸦一样思考》-让孩子学会观察和独立思考！'
 date: 2021-02-02 10:43:43
 tags: [数理思维]
+categories: [数理思维]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-crowthink.png

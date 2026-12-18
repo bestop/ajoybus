@@ -2,6 +2,7 @@
 title: "朗文少儿英语教材《Super Kids》"
 date: 2022-03-17 13:59:38
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/17/朗文少儿英语教材《super-kids》/
 layout: post

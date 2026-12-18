@@ -2,6 +2,7 @@
 title: "Math Learning Center出品~美国原版小学数学练习册Bridges Math"
 date: 2024-05-22 18:35:45
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2024/05/22/math-learning-center出品美国原版小学数学练习册bridges-math/
 layout: post

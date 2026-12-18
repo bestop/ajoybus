@@ -2,6 +2,7 @@
 title: "英文写作入门指导 very easy writing~让孩子写作不再发愁"
 date: 2025-09-01 16:20:30
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/09/01/英文写作入门指导-very-easy-writing让孩子写作不再发愁/
 layout: post

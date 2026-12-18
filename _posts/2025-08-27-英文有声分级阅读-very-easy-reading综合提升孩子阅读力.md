@@ -2,6 +2,7 @@
 title: "英文有声分级阅读 Very Easy Reading~综合提升孩子阅读力"
 date: 2025-08-27 11:56:37
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/08/27/英文有声分级阅读-very-easy-reading综合提升孩子阅读力/
 layout: post

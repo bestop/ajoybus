@@ -2,6 +2,7 @@
 title: "英语启蒙神器！Reading Comprehension for KIDS~让娃爱上阅读，轻松超越同龄人！"
 date: 2025-04-02 14:50:37
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/04/02/英语启蒙神器！reading-comprehension-for-kids让娃爱上阅读，轻松超越/
 layout: post

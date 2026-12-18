@@ -2,6 +2,7 @@
 title: "儿童专注力训练英语作业纸 Concentration Exercises"
 date: 2022-12-30 15:11:06
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2022/12/30/儿童专注力训练英语作业纸-concentration-exercises/
 layout: post

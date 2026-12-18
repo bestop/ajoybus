@@ -2,6 +2,7 @@
 title: "培生幼儿英语探索启蒙教材 My Little Island"
 date: 2023-04-10 13:40:02
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/04/10/培生幼儿英语探索启蒙教材-my-little-island/
 layout: post

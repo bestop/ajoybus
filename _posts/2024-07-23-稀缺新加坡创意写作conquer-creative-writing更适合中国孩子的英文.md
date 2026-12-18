@@ -2,6 +2,7 @@
 title: "稀缺!新加坡创意写作Conquer Creative Writing~更适合中国孩子的英文写作技巧"
 date: 2024-07-23 10:47:34
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/07/23/稀缺新加坡创意写作conquer-creative-writing更适合中国孩子的英文/
 layout: post

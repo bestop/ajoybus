@@ -2,6 +2,7 @@
 title: "稀缺！新加坡公立小学数学课本 My Pals Are Here Maths!"
 date: 2022-03-04 16:07:02
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2022/03/04/稀缺！新加坡公立小学数学课本-my-pals-are-here-maths/
 layout: post

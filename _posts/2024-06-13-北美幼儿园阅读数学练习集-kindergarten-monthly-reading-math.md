@@ -2,6 +2,7 @@
 title: "北美幼儿园阅读+数学练习集 Kindergarten Monthly Reading Math"
 date: 2024-06-13 16:20:13
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2024/06/13/北美幼儿园阅读数学练习集-kindergarten-monthly-reading-math/
 layout: post

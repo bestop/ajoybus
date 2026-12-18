@@ -2,6 +2,7 @@
 title: "美国国家地理少儿原版英语课程 All Together"
 date: 2022-04-25 16:33:57
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/04/25/美国国家地理少儿原版英语课程-all-together/
 layout: post

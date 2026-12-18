@@ -2,6 +2,7 @@
 title: "Reading House系列英文启蒙绘本，一套让父母和孩子都会爱上的童话故事~"
 date: 2023-09-07 11:32:33
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/09/07/reading-house系列英文启蒙绘本，一套让父母和孩子都会爱/
 layout: post

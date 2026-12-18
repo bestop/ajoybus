@@ -2,6 +2,7 @@
 title: "国际学校热门词汇书Vocabulary workshop~揭秘词汇学习最佳方法"
 date: 2023-09-22 15:22:24
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/09/22/国际学校热门词汇书vocabulary-workshop揭秘词汇学习最佳方法/
 layout: post

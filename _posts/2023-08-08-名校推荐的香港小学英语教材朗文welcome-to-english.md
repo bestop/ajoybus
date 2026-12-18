@@ -2,6 +2,7 @@
 title: "名校推荐的香港小学英语教材~朗文Welcome to English"
 date: 2023-08-08 11:15:39
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/08/08/名校推荐的香港小学英语教材朗文welcome-to-english/
 layout: post

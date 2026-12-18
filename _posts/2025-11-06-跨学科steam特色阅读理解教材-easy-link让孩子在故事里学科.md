@@ -2,6 +2,7 @@
 title: "跨学科STEAM特色阅读理解教材 Easy Link~让孩子在故事里学科学、懂艺术"
 date: 2025-11-06 13:23:04
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/11/06/跨学科steam特色阅读理解教材-easy-link让孩子在故事里学科/
 layout: post

@@ -2,6 +2,7 @@
 title: "培生顶级儿童科学教材Big Science系列"
 date: 2024-08-15 20:06:27
 tags: [原版教材, 文体科普]
+categories: [原版教材, 文体科普]
 published: true
 permalink: /2024/08/15/培生顶级儿童科学教材big-science系列/
 layout: post

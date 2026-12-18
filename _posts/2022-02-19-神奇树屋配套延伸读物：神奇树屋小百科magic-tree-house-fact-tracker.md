@@ -2,6 +2,7 @@
 title: "神奇树屋配套延伸读物：神奇树屋小百科Magic Tree House Fact Tracker"
 date: 2022-02-19 13:59:56
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/02/19/神奇树屋配套延伸读物：神奇树屋小百科magic-tree-house-fact-tracker/
 layout: post

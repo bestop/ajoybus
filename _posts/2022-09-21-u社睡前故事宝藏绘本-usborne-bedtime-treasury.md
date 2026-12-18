@@ -2,6 +2,7 @@
 title: "U社睡前故事宝藏绘本 Usborne Bedtime Treasury"
 date: 2022-09-21 11:08:23
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/09/21/u社睡前故事宝藏绘本-usborne-bedtime-treasury/
 layout: post

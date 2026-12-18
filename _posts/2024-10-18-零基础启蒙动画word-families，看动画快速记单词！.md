@@ -2,6 +2,7 @@
 title: "零基础启蒙动画Word Families，看动画快速记单词！"
 date: 2024-10-18 16:35:46
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2024/10/18/零基础启蒙动画word-families，看动画快速记单词！/
 layout: post

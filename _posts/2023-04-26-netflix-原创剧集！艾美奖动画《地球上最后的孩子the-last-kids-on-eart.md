@@ -2,6 +2,7 @@
 title: "Netflix 原创剧集！艾美奖动画《地球上最后的孩子The Last Kids On Earth》 全3季！"
 date: 2023-04-26 16:04:05
 tags: [影视动漫]
+categories: [影视动漫]
 published: true
 permalink: /2023/04/26/netflix-原创剧集！艾美奖动画《地球上最后的孩子the-last-kids-on-eart/
 layout: post

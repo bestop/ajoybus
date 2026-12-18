@@ -2,6 +2,7 @@
 title: "美国幼儿园教材American textbook来了！让娃从小学地道英语"
 date: 2025-01-17 11:06:52
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/01/17/美国幼儿园教材american-textbook来了！让娃从小学地道英语/
 layout: post

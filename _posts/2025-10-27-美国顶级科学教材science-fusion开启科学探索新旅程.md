@@ -2,6 +2,7 @@
 title: "美国顶级科学教材science fusion~开启科学探索新旅程"
 date: 2025-10-27 14:01:53
 tags: [原版教材, 文体科普]
+categories: [原版教材, 文体科普]
 published: true
 permalink: /2025/10/27/美国顶级科学教材science-fusion开启科学探索新旅程/
 layout: post

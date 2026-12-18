@@ -2,6 +2,7 @@
 title: "火爆家长圈的自然拼读字母启蒙书 Phonics letter of the week"
 date: 2023-09-27 09:35:10
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/09/27/火爆家长圈的自然拼读字母启蒙书-phonics-letter-of-the-week/
 layout: post

@@ -2,6 +2,7 @@
 title: "从启蒙到精通~学乐原版儿童英语练习册 Scholastic Learning Express"
 date: 2025-04-15 14:39:44
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/04/15/从启蒙到精通学乐原版儿童英语练习册-scholastic-learning-express/
 layout: post

@@ -2,6 +2,7 @@
 title: "Usborne Beginners Science 初探科学系列"
 date: 2022-02-22 10:45:52
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/02/22/usborne-beginners-science-初探科学系列/
 layout: post

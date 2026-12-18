@@ -2,6 +2,7 @@
 title: "超棒的幼小衔接视觉指导练习册 The Visual Guide"
 date: 2022-07-06 15:28:23
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/07/06/超棒的幼小衔接视觉指导练习册-the-visual-guide/
 layout: post

@@ -2,6 +2,7 @@
 title: "自我介绍作业纸 All About Me，让孩子们学会自我认知、喜好表达，用口语表达全方位展示自己！"
 date: 2023-08-02 11:01:27
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/08/02/自我介绍作业纸-all-about-me，让孩子们学会自我认知、喜/
 layout: post

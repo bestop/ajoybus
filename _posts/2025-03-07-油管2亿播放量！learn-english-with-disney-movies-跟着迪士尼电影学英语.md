@@ -2,6 +2,7 @@
 title: "油管2亿播放量！Learn English with Disney Movies 跟着迪士尼电影学英语"
 date: 2025-03-07 18:04:12
 tags: [影视动漫, 英语启蒙]
+categories: [影视动漫, 英语启蒙]
 published: true
 permalink: /2025/03/07/油管2亿播放量！learn-english-with-disney-movies-跟着迪士尼电影学英语/
 layout: post

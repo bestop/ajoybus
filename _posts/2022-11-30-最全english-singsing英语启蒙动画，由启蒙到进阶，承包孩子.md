@@ -2,6 +2,7 @@
 title: "最全English Singsing英语启蒙动画，由启蒙到进阶，承包孩子的整个英语学习！"
 date: 2022-11-30 16:18:22
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/11/30/最全english-singsing英语启蒙动画，由启蒙到进阶，承包孩子/
 layout: post

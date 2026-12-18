@@ -2,6 +2,7 @@
 title: "7200 Key English Words~解锁英语高阶的词汇密码"
 date: 2025-09-11 10:58:53
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/09/11/7200-key-english-words解锁英语高阶的词汇密码/
 layout: post

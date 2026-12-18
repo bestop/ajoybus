@@ -2,6 +2,7 @@
 title: '1236页原版练习册，孩子30周的数学、语法和阅读练习册'
 date: 2021-02-01 10:43:43
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-evanmoordaily.png

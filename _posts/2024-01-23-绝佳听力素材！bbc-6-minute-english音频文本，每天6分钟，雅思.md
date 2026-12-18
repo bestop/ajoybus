@@ -2,6 +2,7 @@
 title: "绝佳听力素材！BBC 6 Minute English音频+文本，每天6分钟，雅思轻松过"
 date: 2024-01-23 18:47:34
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/01/23/绝佳听力素材！bbc-6-minute-english音频文本，每天6分钟，雅思/
 layout: post

@@ -2,6 +2,7 @@
 title: "穿越时空的英语启蒙之旅：LittleFox~Photo Travels 奇幻照片之旅"
 date: 2025-12-24 15:17:21
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2025/12/24/穿越时空的英语启蒙之旅：littlefoxphoto-travels-奇幻照片之旅/
 layout: post

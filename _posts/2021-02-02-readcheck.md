@@ -2,6 +2,7 @@
 title: '风靡北美的Reading Comprehension Check 初级英语阅读理解练习册'
 date: 2021-02-02 10:43:43
 tags: [英语启蒙,分级阅读]
+categories: [英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-readcheck.png

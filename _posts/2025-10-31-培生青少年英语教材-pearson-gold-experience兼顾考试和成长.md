@@ -2,6 +2,7 @@
 title: "培生青少年英语教材 Pearson Gold Experience~兼顾考试和成长"
 date: 2025-10-31 10:58:04
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/10/31/培生青少年英语教材-pearson-gold-experience兼顾考试和成长/
 layout: post

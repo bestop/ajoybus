@@ -2,6 +2,7 @@
 title: "学龄前STEM科普获奖动画片Ask the Storybots"
 date: 2025-12-12 15:49:29
 tags: [影视动漫, 文体科普]
+categories: [影视动漫, 文体科普]
 published: true
 permalink: /2025/12/12/学龄前stem科普获奖动画片ask-the-storybots/
 layout: post

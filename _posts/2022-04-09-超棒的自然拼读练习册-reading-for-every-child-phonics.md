@@ -2,6 +2,7 @@
 title: "超棒的自然拼读练习册 Reading for Every Child Phonics"
 date: 2022-04-09 16:33:14
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/04/09/超棒的自然拼读练习册-reading-for-every-child-phonics/
 layout: post

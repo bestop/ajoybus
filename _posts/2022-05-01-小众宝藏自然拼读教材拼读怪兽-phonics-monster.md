@@ -2,6 +2,7 @@
 title: "小众宝藏自然拼读教材~拼读怪兽 Phonics Monster"
 date: 2022-05-01 20:59:09
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/05/01/小众宝藏自然拼读教材拼读怪兽-phonics-monster/
 layout: post

@@ -2,6 +2,7 @@
 title: "寒假必备刷题练习，Spectrum Language Arts and Math 帮孩子搞定小学英文、数学核心知识点~"
 date: 2022-12-28 14:23:42
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2022/12/28/寒假必备刷题练习，spectrum-language-arts-and-math-帮孩子搞定小学英文/
 layout: post

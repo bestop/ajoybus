@@ -2,6 +2,7 @@
 title: "TPT原版趣味写作启蒙练习册 How to Write Sentences，带娃写出英文好句子"
 date: 2023-04-04 15:37:58
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/04/04/tpt原版趣味写作启蒙练习册-how-to-write-sentences，带娃写出英文好/
 layout: post

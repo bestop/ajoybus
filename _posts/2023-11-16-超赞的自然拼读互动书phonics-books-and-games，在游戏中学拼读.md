@@ -2,6 +2,7 @@
 title: "超赞的自然拼读互动书Phonics Books and Games，在游戏中学拼读"
 date: 2023-11-16 15:06:09
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/11/16/超赞的自然拼读互动书phonics-books-and-games，在游戏中学拼读/
 layout: post

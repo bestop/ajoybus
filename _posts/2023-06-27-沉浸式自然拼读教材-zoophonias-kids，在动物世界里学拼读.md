@@ -2,6 +2,7 @@
 title: "沉浸式自然拼读教材 Zoophonia&#8217;s Kids，在动物世界里学拼读"
 date: 2023-06-27 15:46:43
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/06/27/沉浸式自然拼读教材-zoophonias-kids，在动物世界里学拼读/
 layout: post

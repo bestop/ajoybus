@@ -2,6 +2,7 @@
 title: "英文原版儿童科普视频《Crash Course Kids》"
 date: 2022-05-12 16:30:09
 tags: [文体科普]
+categories: [文体科普]
 published: true
 permalink: /2022/05/12/英文原版儿童科普视频《crash-course-kids》/
 layout: post

@@ -2,6 +2,7 @@
 title: "稀缺自然拼读教材 Speed Phonics~快速掌握拼读规律"
 date: 2023-07-08 14:16:46
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/07/08/稀缺自然拼读教材-speed-phonics快速掌握拼读规律/
 layout: post

@@ -2,6 +2,7 @@
 title: "英文写作技巧海报 Writing Anchor Chart~26个英语写作具体技巧，带你了解国外怎么教孩子写作文"
 date: 2022-12-07 16:34:35
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/12/07/英文写作技巧海报-writing-anchor-chart26个英语写作具体技巧，带/
 layout: post

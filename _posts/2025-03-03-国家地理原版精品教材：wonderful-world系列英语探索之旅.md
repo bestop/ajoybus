@@ -2,6 +2,7 @@
 title: "国家地理原版精品教材：Wonderful World系列英语探索之旅"
 date: 2025-03-03 16:10:15
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/03/03/国家地理原版精品教材：wonderful-world系列英语探索之旅/
 layout: post

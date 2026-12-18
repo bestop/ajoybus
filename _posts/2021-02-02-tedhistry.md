@@ -2,6 +2,7 @@
 title: '128集TED-Ed英文动画短片，让孩子彻底迷上人文历史！'
 date: 2021-02-02 10:43:43
 tags: [数理思维,英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-tedhistry.png

@@ -2,6 +2,7 @@
 title: "科普类阅读理解练习册天花板 Reading for Comprehension~剑少风格题型+非虚构阅读"
 date: 2024-05-09 11:41:19
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/05/09/科普类阅读理解练习册天花板-reading-for-comprehension剑少风格题型/
 layout: post

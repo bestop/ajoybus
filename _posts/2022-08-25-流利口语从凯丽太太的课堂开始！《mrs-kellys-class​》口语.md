@@ -2,6 +2,7 @@
 title: "流利口语从凯丽太太的课堂开始！《Mrs. Kelly&#8217;s Class​》口语启蒙动画"
 date: 2022-08-25 14:58:23
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/08/25/流利口语从凯丽太太的课堂开始！《mrs-kellys-class​》口语/
 layout: post

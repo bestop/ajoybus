@@ -2,6 +2,7 @@
 title: '不可错过的BBC恐龙冒险真人科普剧'
 date: 2021-02-02 10:43:43
 tags: [英语启蒙,数理思维]
+categories: [英语启蒙, 数理思维]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-bbcdragon.png

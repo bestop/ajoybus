@@ -2,6 +2,7 @@
 title: "学乐词汇教材 Systematic Word Study~小学生拼写必备"
 date: 2023-01-03 18:07:28
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/01/03/学乐词汇教材-systematic-word-study小学生拼写必备/
 layout: post

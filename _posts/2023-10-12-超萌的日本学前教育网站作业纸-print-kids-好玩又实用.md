@@ -2,6 +2,7 @@
 title: "超萌的日本学前教育网站作业纸 print-kids ~ 好玩又实用"
 date: 2023-10-12 16:34:54
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2023/10/12/超萌的日本学前教育网站作业纸-print-kids-好玩又实用/
 layout: post

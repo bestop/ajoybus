@@ -2,6 +2,7 @@
 title: "儿童科普阅读入门 Usborne Beginners Science 初探科学系列"
 date: 2024-06-24 11:05:53
 tags: [文体科普]
+categories: [文体科普]
 published: true
 permalink: /2024/06/24/儿童科普阅读入门-usborne-beginners-science-初探科学系列/
 layout: post

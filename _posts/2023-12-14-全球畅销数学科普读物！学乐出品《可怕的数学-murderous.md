@@ -2,6 +2,7 @@
 title: "全球畅销数学科普读物！学乐出品《可怕的数学 Murderous Maths》系列"
 date: 2023-12-14 15:53:49
 tags: [原版教材, 数理思维]
+categories: [原版教材, 数理思维]
 published: true
 permalink: /2023/12/14/全球畅销数学科普读物！学乐出品《可怕的数学-murderous/
 layout: post

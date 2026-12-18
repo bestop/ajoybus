@@ -2,6 +2,7 @@
 title: "英文原版趣味语法漫画书《 Words Are Categorical》"
 date: 2023-04-19 16:05:45
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/04/19/英文原版趣味语法漫画书《-words-are-categorical》/
 layout: post

@@ -2,6 +2,7 @@
 title: "全美畅销！Brain Quest 阅读卡片，让英文启蒙+逻辑思维变得轻松自在！"
 date: 2023-05-19 13:22:31
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/05/19/全美畅销！brain-quest-阅读卡片，让英文启蒙逻辑思维变/
 layout: post

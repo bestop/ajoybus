@@ -2,6 +2,7 @@
 title: "背单词神器！牛津神奇英语单词书 Oxford Word Magic，轻松掌握1500个单词"
 date: 2022-07-14 17:29:54
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/07/14/背单词神器！牛津神奇英语单词书-oxford-word-magic，轻松掌握15/
 layout: post

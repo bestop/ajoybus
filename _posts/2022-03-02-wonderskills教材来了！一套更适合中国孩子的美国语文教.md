@@ -2,6 +2,7 @@
 title: "WonderSkills教材来了！一套更适合中国孩子的美国语文教材"
 date: 2022-03-02 10:04:33
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/02/wonderskills教材来了！一套更适合中国孩子的美国语文教/
 layout: post

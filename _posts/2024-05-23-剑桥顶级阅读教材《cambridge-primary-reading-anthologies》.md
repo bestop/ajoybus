@@ -2,6 +2,7 @@
 title: "剑桥顶级阅读教材《Cambridge Primary Reading Anthologies》"
 date: 2024-05-23 11:38:04
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/05/23/剑桥顶级阅读教材《cambridge-primary-reading-anthologies》/
 layout: post

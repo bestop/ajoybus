@@ -2,6 +2,7 @@
 title: "自然拼读怎样教？Twinkl Phonics一套搞定"
 date: 2022-05-04 18:07:12
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/05/04/自然拼读怎样教？twinkl-phonics一套搞定/
 layout: post

@@ -2,6 +2,7 @@
 title: "剑桥英语教材Cambridge Uncover~引领青少年英语教育新潮流"
 date: 2025-10-28 16:02:24
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/10/28/剑桥英语教材cambridge-uncover引领青少年英语教育新潮流/
 layout: post

@@ -2,6 +2,7 @@
 title: "柯林斯听力教材 Real Lives Real listening~在真实语境中进行听力训练"
 date: 2022-08-04 16:54:01
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/08/04/柯林斯听力教材-real-lives-real-listening在真实语境中进行听力训练/
 layout: post

@@ -2,6 +2,7 @@
 title: "解开句子中的拼读密码~自然拼读启蒙读物《I can read phonics sentences》"
 date: 2024-07-08 13:21:50
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/07/08/解开句子中的拼读密码自然拼读启蒙读物《i-can-read-phonics-sentences/
 layout: post

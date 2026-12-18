@@ -2,6 +2,7 @@
 title: "Compass少儿英语阅读教材Reading Future~引领未来的跨学科阅读训练"
 date: 2025-11-19 14:10:13
 tags: [原版教材]
+categories: [原版教材]
 published: true
 permalink: /2025/11/19/compass少儿英语阅读教材reading-future引领未来的跨学科阅读训/
 layout: post

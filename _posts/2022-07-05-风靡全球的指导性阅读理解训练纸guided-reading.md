@@ -2,6 +2,7 @@
 title: "风靡全球的指导性阅读理解训练纸Guided Reading"
 date: 2022-07-05 09:41:02
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/07/05/风靡全球的指导性阅读理解训练纸guided-reading/
 layout: post

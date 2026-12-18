@@ -2,6 +2,7 @@
 title: "国家地理 National Geographic 2025 探索纪实的百年传奇"
 date: 2025-07-17 15:43:46
 tags: [文体科普]
+categories: [文体科普]
 published: true
 permalink: /2025/07/17/国家地理-national-geographic-2025-探索纪实的百年传奇/
 layout: post

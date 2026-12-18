@@ -2,6 +2,7 @@
 title: "男孩的最爱~BBC儿童纪录片《神奇的机器Catie&#8217;s Amzaing Machines》，车迷必看！"
 date: 2022-03-16 10:58:51
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/03/16/男孩的最爱bbc儿童纪录片《神奇的机器caties-amzaing-machines》，车/
 layout: post

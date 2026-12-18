@@ -2,6 +2,7 @@
 title: "不容错过的儿童英语科普动画《Meet the Animals》"
 date: 2022-11-12 07:22:35
 tags: [影视动漫, 文体科普]
+categories: [影视动漫, 文体科普]
 published: true
 permalink: /2022/11/12/不容错过的儿童英语科普动画《meet-the-animals》/
 layout: post

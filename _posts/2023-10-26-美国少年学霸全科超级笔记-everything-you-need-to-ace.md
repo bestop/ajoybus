@@ -2,6 +2,7 @@
 title: "美国少年学霸全科超级笔记 Everything You Need to Ace"
 date: 2023-10-26 11:11:55
 tags: [原版教材, 数理思维, 文体科普, 英语启蒙]
+categories: [原版教材, 数理思维, 文体科普, 英语启蒙]
 published: true
 permalink: /2023/10/26/美国少年学霸全科超级笔记-everything-you-need-to-ace/
 layout: post

@@ -2,6 +2,7 @@
 title: "超高颜值的高频词翻翻书 Sight Words Fluency Flip Books"
 date: 2023-05-29 15:13:36
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/05/29/超高颜值的高频词翻翻书-sight-words-fluency-flip-books/
 layout: post

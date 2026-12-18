@@ -2,6 +2,7 @@
 title: "比尔盖茨力荐的顶尖数学思维练习册~Zearn Maths"
 date: 2022-11-22 16:58:18
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2022/11/22/比尔盖茨力荐的顶尖数学思维练习册zearn-maths/
 layout: post

@@ -2,6 +2,7 @@
 title: "《Little Sports》儿童运动视频-居家锻炼动起来"
 date: 2022-07-25 12:56:23
 tags: [文体科普]
+categories: [文体科普]
 published: true
 permalink: /2022/07/25/《little-sports》儿童运动视频-居家锻炼动起来/
 layout: post

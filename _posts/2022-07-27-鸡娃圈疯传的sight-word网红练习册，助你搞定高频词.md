@@ -2,6 +2,7 @@
 title: "鸡娃圈疯传的Sight Word网红练习册，助你搞定高频词"
 date: 2022-07-27 14:23:40
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/07/27/鸡娃圈疯传的sight-word网红练习册，助你搞定高频词/
 layout: post

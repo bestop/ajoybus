@@ -2,6 +2,7 @@
 title: "国际知名小学常用拼读教材~EFL Phonics"
 date: 2023-06-10 16:38:55
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/06/10/国际知名小学常用拼读教材efl-phonics/
 layout: post

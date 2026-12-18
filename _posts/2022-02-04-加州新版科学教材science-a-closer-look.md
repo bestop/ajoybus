@@ -2,6 +2,7 @@
 title: "加州新版科学教材Science A Closer Look"
 date: 2022-02-04 10:40:38
 tags: [原版教材, 文体科普, 英语启蒙]
+categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2022/02/04/加州新版科学教材science-a-closer-look/
 layout: post

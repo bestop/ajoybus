@@ -2,6 +2,7 @@
 title: "备考YLE,KET,PET绝佳教材《Time to talk》，从低阶到高阶，口语系统训练必收！"
 date: 2023-03-30 16:40:00
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/03/30/备考yleketpet绝佳教材《time-to-talk》，从低阶到高阶，口语系/
 layout: post

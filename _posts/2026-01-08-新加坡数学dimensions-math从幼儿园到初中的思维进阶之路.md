@@ -2,6 +2,7 @@
 title: "新加坡数学Dimensions Math~从幼儿园到初中的思维进阶之路"
 date: 2026-01-08 16:29:23
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2026/01/08/新加坡数学dimensions-math从幼儿园到初中的思维进阶之路/
 layout: post

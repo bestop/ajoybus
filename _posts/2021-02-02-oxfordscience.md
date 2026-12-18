@@ -2,6 +2,7 @@
 title: '殿堂级教材牛津科学，让孩子像国际学校牛娃一样优秀！'
 date: 2021-02-02 10:43:43
 tags: [数理思维,英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-oxfordscience.png

@@ -2,6 +2,7 @@
 title: "美国重点小学教辅书 Skill Sharpeners 全系列~与国外同步学"
 date: 2023-01-13 16:26:17
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/01/13/美国重点小学教辅书-skill-sharpeners-全系列与国外同步学/
 layout: post

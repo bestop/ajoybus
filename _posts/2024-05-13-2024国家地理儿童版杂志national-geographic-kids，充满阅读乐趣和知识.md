@@ -2,6 +2,7 @@
 title: "2024国家地理儿童版杂志National Geographic Kids，充满阅读乐趣和知识！"
 date: 2024-05-13 15:42:20
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/05/13/2024国家地理儿童版杂志national-geographic-kids，充满阅读乐趣和知识/
 layout: post

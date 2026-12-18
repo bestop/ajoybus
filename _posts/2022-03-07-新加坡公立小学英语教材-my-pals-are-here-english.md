@@ -2,6 +2,7 @@
 title: "新加坡公立小学英语教材 my pals are here English"
 date: 2022-03-07 16:36:23
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/03/07/新加坡公立小学英语教材-my-pals-are-here-english/
 layout: post

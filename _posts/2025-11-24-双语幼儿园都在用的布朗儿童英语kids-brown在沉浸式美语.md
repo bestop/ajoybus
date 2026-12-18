@@ -2,6 +2,7 @@
 title: "双语幼儿园都在用的布朗儿童英语Kids Brown~在沉浸式美语环境中自然“习得”英语"
 date: 2025-11-24 10:22:12
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2025/11/24/双语幼儿园都在用的布朗儿童英语kids-brown在沉浸式美语/
 layout: post

@@ -2,6 +2,7 @@
 title: "风靡美国幼儿园的英语启蒙开口神器 ELF Learning"
 date: 2023-04-06 15:49:00
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/04/06/风靡美国幼儿园的英语启蒙开口神器-elf-learning/
 layout: post

@@ -2,6 +2,7 @@
 title: "超实用的小学生口语专项训练教材 Everyone Speak Kids"
 date: 2022-08-17 10:58:08
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/08/17/超实用的小学生口语专项训练教材-everyone-speak-kids/
 layout: post

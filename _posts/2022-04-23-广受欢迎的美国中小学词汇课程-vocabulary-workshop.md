@@ -2,6 +2,7 @@
 title: "广受欢迎的美国中小学词汇课程 Vocabulary Workshop"
 date: 2022-04-23 16:49:49
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/04/23/广受欢迎的美国中小学词汇课程-vocabulary-workshop/
 layout: post

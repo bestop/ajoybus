@@ -2,6 +2,7 @@
 title: "令全世界孩子着迷的环球神级少儿科普杂志《How it works》"
 date: 2024-05-21 15:40:54
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/05/21/令全世界孩子着迷的环球神级少儿科普杂志《how-it-works/
 layout: post

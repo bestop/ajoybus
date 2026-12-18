@@ -2,6 +2,7 @@
 title: "《The Big Debate大辩论》~英语考题出处，培养孩子思辨能力的利器"
 date: 2024-05-24 13:58:41
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/05/24/《the-big-debate大辩论》英语考题出处，培养孩子思辨能力/
 layout: post

@@ -2,6 +2,7 @@
 title: "DK Scientists 科学家的故事~关于世界上最聪明的人"
 date: 2022-02-28 11:01:26
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/02/28/dk-scientists-科学家的故事关于世界上最聪明的人/
 layout: post

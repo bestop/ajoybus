@@ -2,6 +2,7 @@
 title: "《Tales of China 中国好故事》有声分级读物！~用世界听得懂的语言，讲最美中国故事！"
 date: 2023-11-09 16:14:52
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/11/09/《tales-of-china-中国好故事》有声分级读物！用世界听得懂/
 layout: post

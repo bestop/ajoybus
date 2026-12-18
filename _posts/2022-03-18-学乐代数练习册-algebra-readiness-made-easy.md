@@ -2,6 +2,7 @@
 title: "学乐代数练习册 Algebra readiness made easy"
 date: 2022-03-18 10:55:31
 tags: [原版教材, 数理思维]
+categories: [原版教材, 数理思维]
 published: true
 permalink: /2022/03/18/学乐代数练习册-algebra-readiness-made-easy/
 layout: post

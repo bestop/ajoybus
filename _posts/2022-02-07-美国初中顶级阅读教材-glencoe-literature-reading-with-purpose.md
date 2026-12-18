@@ -2,6 +2,7 @@
 title: "美国初中顶级阅读教材 Glencoe Literature Reading With Purpose"
 date: 2022-02-07 18:02:37
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/07/美国初中顶级阅读教材-glencoe-literature-reading-with-purpose/
 layout: post

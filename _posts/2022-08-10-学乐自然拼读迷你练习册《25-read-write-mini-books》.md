@@ -2,6 +2,7 @@
 title: "学乐自然拼读迷你练习册《25 Read &#038; Write Mini-books》"
 date: 2022-08-10 15:13:29
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/08/10/学乐自然拼读迷你练习册《25-read-write-mini-books》/
 layout: post

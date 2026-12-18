@@ -2,6 +2,7 @@
 title: "美国大名鼎鼎的Reader&#8217;s Theater：让孩子在有趣的角色扮演中飙出流利口语！"
 date: 2023-05-12 13:23:02
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/05/12/美国大名鼎鼎的readers-theater：让孩子在有趣的角色扮演中/
 layout: post

@@ -2,6 +2,7 @@
 title: '读完《哈利波特》，才算跨过英语阅读的分水岭'
 date: 2021-02-02 10:43:43
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 hideInList: false
 feature: /post-images/2020-03-01-harrypotter2.png

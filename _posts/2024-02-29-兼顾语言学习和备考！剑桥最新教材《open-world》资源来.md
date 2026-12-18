@@ -2,6 +2,7 @@
 title: "兼顾语言学习和备考！剑桥最新教材《Open World》资源来了！"
 date: 2024-02-29 11:11:49
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/02/29/兼顾语言学习和备考！剑桥最新教材《open-world》资源来/
 layout: post

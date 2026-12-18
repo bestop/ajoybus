@@ -2,6 +2,7 @@
 title: "风靡全球的原版作业纸Reading Eggs"
 date: 2022-03-17 13:34:21
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2022/03/17/风靡全球的原版作业纸reading-eggs/
 layout: post

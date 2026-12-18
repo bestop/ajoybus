@@ -2,6 +2,7 @@
 title: "国家地理首部青少年科学探险小说《Explorer Academy》~ 鼓励孩子大胆探索未知的世界"
 date: 2022-08-20 07:58:40
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/08/20/国家地理首部青少年科学探险小说《explorer-academy》-鼓励孩/
 layout: post

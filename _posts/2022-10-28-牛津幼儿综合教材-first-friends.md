@@ -2,6 +2,7 @@
 title: "牛津幼儿综合教材 First Friends"
 date: 2022-10-28 15:34:50
 tags: [原版教材, 英语启蒙]
+categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/10/28/牛津幼儿综合教材-first-friends/
 layout: post

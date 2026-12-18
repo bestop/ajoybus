@@ -2,6 +2,7 @@
 title: "小红书超火的Read and Master单词卡片书，用拼读规则读懂小短文！"
 date: 2023-08-30 14:27:38
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2023/08/30/小红书超火的read-and-master单词卡片书，用拼读规则读懂小/
 layout: post

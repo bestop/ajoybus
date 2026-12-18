@@ -2,6 +2,7 @@
 title: "BBC情商启蒙动画《Feeling Better》-让孩子做自己情绪的主人"
 date: 2023-09-25 14:48:49
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/09/25/bbc情商启蒙动画《feeling-better》-让孩子做自己情绪的主人/
 layout: post

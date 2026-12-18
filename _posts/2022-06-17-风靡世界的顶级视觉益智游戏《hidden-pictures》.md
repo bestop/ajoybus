@@ -2,6 +2,7 @@
 title: "风靡世界的顶级视觉益智游戏《Hidden Pictures》"
 date: 2022-06-17 16:09:13
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2022/06/17/风靡世界的顶级视觉益智游戏《hidden-pictures》/
 layout: post

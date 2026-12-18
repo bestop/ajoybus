@@ -2,6 +2,7 @@
 title: "Diary of a Pug 哈巴狗日记4册,儿童全彩图画故事书,培养孩子对阅读的热爱"
 date: 2022-06-26 17:31:25
 tags: [绘本童谣, 英语启蒙]
+categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/06/26/diary-of-a-pug-哈巴狗日记4册儿童全彩图画故事书培养孩子对/
 layout: post

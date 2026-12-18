@@ -2,6 +2,7 @@
 title: "火爆全网的外教美语视频教材American Textbook Reading"
 date: 2024-03-23 11:02:28
 tags: [原版教材, 文体科普, 英语启蒙]
+categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2024/03/23/火爆全网的外教美语视频教材american-textbook-reading/
 layout: post

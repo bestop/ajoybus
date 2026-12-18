@@ -2,6 +2,7 @@
 title: "风靡全球的原版作业纸Reading Eggs~帮孩子轻松搞定字母、自然拼读、阅读理解和数学"
 date: 2023-09-01 11:21:44
 tags: [数理思维, 英语启蒙]
+categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/09/01/风靡全球的原版作业纸reading-eggs帮孩子轻松搞定字母、/
 layout: post

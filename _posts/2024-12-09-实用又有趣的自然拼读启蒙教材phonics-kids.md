@@ -2,6 +2,7 @@
 title: "实用又有趣的自然拼读启蒙教材Phonics Kids"
 date: 2024-12-09 11:08:40
 tags: [英语启蒙]
+categories: [英语启蒙]
 published: true
 permalink: /2024/12/09/实用又有趣的自然拼读启蒙教材phonics-kids/
 layout: post

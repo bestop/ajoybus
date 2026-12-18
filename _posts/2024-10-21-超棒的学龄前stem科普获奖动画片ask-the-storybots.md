@@ -2,6 +2,7 @@
 title: "超棒的学龄前STEM科普获奖动画片Ask the Storybots"
 date: 2024-10-21 15:49:35
 tags: [文体科普, 英语启蒙]
+categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/10/21/超棒的学龄前stem科普获奖动画片ask-the-storybots/
 layout: post

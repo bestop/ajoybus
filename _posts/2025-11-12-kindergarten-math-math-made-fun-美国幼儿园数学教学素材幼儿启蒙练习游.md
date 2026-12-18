@@ -2,6 +2,7 @@
 title: "Kindergarten Math: Math Made Fun! 美国幼儿园数学教学素材幼儿启蒙练习游戏卡"
 date: 2025-11-12 13:34:37
 tags: [数理思维]
+categories: [数理思维]
 published: true
 permalink: /2025/11/12/kindergarten-math-math-made-fun-美国幼儿园数学教学素材幼儿启蒙练习游/
 layout: post
