@@ -69,11 +69,7 @@ navs:
 
   -
     href: /tags/
-    label: 频道
-
-  -
-    href: /wiki/
-    label: 栏目
+    label: 标签
 
   -
     href: /links/

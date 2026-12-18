@@ -1,10 +1,9 @@
 ---
 layout: page
-title: 频道
+title: 栏目
 description: 人越学越觉得自己无知
-keywords: BBC, 频道
+keywords: BBC, 栏目
 comments: false
-menu: 栏目
 permalink: /wiki/
 ---
 

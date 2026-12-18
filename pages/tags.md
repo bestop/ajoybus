@@ -1,40 +1,25 @@
 ---
 layout: page
-title: 频道
-description: 按内容主题浏览全站资源频道
-keywords: 频道, 标签, 启蒙资源
+title: 标签
+description: 按内容主题浏览全站资源标签
+keywords: 标签, 启蒙资源
 comments: false
-menu: 频道
+menu: 标签
 permalink: /tags/
 ---
 
 {% assign cat_names = '英语启蒙,数理思维,原版教材,绘本童谣,文体科普,国学启蒙,影视动漫,经验分享' | split: ',' %}
-{% assign sorted_tags = site.tags | sort %}
+{% capture tagline %}{% for tag in site.tags %}{% unless cat_names contains tag[0] %}{{ tag.last | size | plus: 10000 }}:{{ tag[0] }},{% endunless %}{% endfor %}{% endcapture %}
+{% assign sorted_tags = tagline | split: ',' | sort | reverse %}
 <section class="container posts-content">
-<div class="post-cate">
-  <ul class="list-group">
-  {% for tag in sorted_tags %}
-  {% unless cat_names contains tag[0] %}
-    <li class="list-group-item">
-      <a href="#{{ tag[0] }}">{{ tag[0] }}</a>
-      <span class="badge">{{ tag.last | size }}</span>
-    </li>
-  {% endunless %}
-  {% endfor %}
-  </ul>
+<div class="post-cate" style="display:flex;flex-wrap:wrap;gap:6px 8px;">
+{% for item in sorted_tags %}
+{% assign parts = item | split: ':' %}
+{% assign count = parts[0] | minus: 10000 %}
+  <span style="display:inline-block;padding:3px 10px;border:1px solid #d3d3d3;border-radius:12px;background-color:#f5f8fc;font-size:14px;">
+    {{ parts[1] }} <span class="badge" style="background-color:#a0c3e8;">{{ count }}</span>
+  </span>
+{% endfor %}
 </div>
-{% for tag in sorted_tags %}
-{% unless cat_names contains tag[0] %}
-<h3 id="{{ tag[0] }}">{{ tag[0] }} <small>({{ tag.last | size }})</small></h3>
-<ol class="posts-list">
-{% for post in tag.last %}
-<li class="posts-list-item">
-  <span class="posts-list-meta">{{ post.date | date:"%Y-%m-%d" }}</span>
-  <a class="posts-list-name" href="{{ site.url }}{{ post.url }}">{{ post.title }}</a>
-</li>
-{% endfor %}
-</ol>
-{% endunless %}
-{% endfor %}
 </section>
 <!-- /section.content -->
