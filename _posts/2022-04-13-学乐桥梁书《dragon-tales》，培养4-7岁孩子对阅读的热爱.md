@@ -1,7 +1,7 @@
 ---
 title: "学乐桥梁书《Dragon Tales》，培养4-7岁孩子对阅读的热爱~"
 date: 2022-04-13 12:26:02
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,词汇,绘本]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/04/13/学乐桥梁书《dragon-tales》，培养4-7岁孩子对阅读的热爱/

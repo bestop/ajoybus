@@ -1,7 +1,7 @@
 ---
 title: "小学英语核心词汇 1200 key English Words~开启词汇学习新旅程"
 date: 2025-09-12 14:14:42
-tags: [英语启蒙]
+tags: [英语启蒙,小学,词汇,口语]
 categories: [英语启蒙]
 published: true
 permalink: /2025/09/12/小学英语核心词汇-1200-key-english-words开启词汇学习新旅程/

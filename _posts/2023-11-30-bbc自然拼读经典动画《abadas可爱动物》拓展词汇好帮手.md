@@ -1,7 +1,7 @@
 ---
 title: "BBC自然拼读经典动画《Abadas可爱动物》~拓展词汇好帮手"
 date: 2023-11-30 18:07:53
-tags: [影视动漫, 英语启蒙]
+tags: [影视动漫,英语启蒙,自然拼读,词汇,动画,科普]
 categories: [影视动漫, 英语启蒙]
 published: true
 permalink: /2023/11/30/bbc自然拼读经典动画《abadas可爱动物》拓展词汇好帮手/

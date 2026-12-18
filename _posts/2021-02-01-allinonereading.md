@@ -1,7 +1,7 @@
 ---
 title: '自然拼读海报&拼读主题分类阅读理解练习册 All-in-One Reading Passages'
 date: 2021-02-01 10:47:43
-tags: [英语启蒙,自然拼读]
+tags: [英语启蒙,自然拼读,词汇,阅读理解,作业纸]
 categories: [英语启蒙]
 published: true
 hideInList: false

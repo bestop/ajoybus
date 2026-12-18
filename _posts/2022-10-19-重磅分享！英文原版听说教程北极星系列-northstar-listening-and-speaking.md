@@ -1,7 +1,7 @@
 ---
 title: "重磅分享！英文原版听说教程北极星系列 NorthStar Listening and Speaking"
 date: 2022-10-19 11:49:10
-tags: [英语启蒙]
+tags: [英语启蒙,语法,写作,口语,听力,阅读理解,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2022/10/19/重磅分享！英文原版听说教程北极星系列-northstar-listening-and-speaking/

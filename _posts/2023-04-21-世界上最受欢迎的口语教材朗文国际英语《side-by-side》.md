@@ -1,7 +1,7 @@
 ---
 title: "世界上最受欢迎的口语教材~朗文国际英语《Side by Side》"
 date: 2023-04-21 15:30:57
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,词汇,语法,口语,作业纸,语文]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/04/21/世界上最受欢迎的口语教材朗文国际英语《side-by-side》/

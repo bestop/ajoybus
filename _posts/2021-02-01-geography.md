@@ -1,7 +1,7 @@
 ---
 title: '国家地理科普启蒙双语纪录片-《小探险家双语百科》'
 date: 2021-02-01 10:43:43
-tags: [数理思维]
+tags: [数理思维,纪录片,科普]
 categories: [数理思维]
 published: true
 hideInList: false

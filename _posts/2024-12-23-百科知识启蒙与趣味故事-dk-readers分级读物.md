@@ -1,7 +1,7 @@
 ---
 title: "百科知识启蒙与趣味故事 | DK Readers分级读物"
 date: 2024-12-23 16:31:59
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,分级阅读,高频词,故事,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/12/23/百科知识启蒙与趣味故事-dk-readers分级读物/

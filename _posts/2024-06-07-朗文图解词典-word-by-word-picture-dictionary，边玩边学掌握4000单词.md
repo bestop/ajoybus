@@ -1,7 +1,7 @@
 ---
 title: "朗文图解词典 Word by word Picture Dictionary，边玩边学掌握4000+单词"
 date: 2024-06-07 11:17:20
-tags: [英语启蒙]
+tags: [英语启蒙,幼儿园,词汇,口语,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2024/06/07/朗文图解词典-word-by-word-picture-dictionary，边玩边学掌握4000单词/

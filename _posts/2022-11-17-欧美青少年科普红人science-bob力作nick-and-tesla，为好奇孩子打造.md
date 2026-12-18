@@ -1,7 +1,7 @@
 ---
 title: "欧美青少年科普红人SCIENCE BOB力作Nick and Tesla，为好奇孩子打造的最佳科学故事书"
 date: 2022-11-17 16:16:10
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,故事,科普,数理]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/11/17/欧美青少年科普红人science-bob力作nick-and-tesla，为好奇孩子打造/

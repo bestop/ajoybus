@@ -1,7 +1,7 @@
 ---
 title: '全球顶级阅读教材,帮孩子轻松get超强阅读力'
 date: 2021-02-02 10:43:43
-tags: [英语启蒙,分级阅读]
+tags: [英语启蒙,分级阅读,小学,词汇,阅读理解,科普,语文]
 categories: [英语启蒙]
 published: true
 hideInList: false

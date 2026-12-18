@@ -4,7 +4,7 @@ title: 频道
 description: 人越学越觉得自己无知
 keywords: BBC, 频道
 comments: false
-menu: 频道
+menu: 栏目
 permalink: /wiki/
 ---
 

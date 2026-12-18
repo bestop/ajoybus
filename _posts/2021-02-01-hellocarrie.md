@@ -1,7 +1,7 @@
 ---
 title: '油管超火爆的50个自然拼读真人外教视频'
 date: 2021-02-01 10:47:43
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,词汇,儿歌,动画]
 categories: [英语启蒙]
 published: true
 hideInList: false

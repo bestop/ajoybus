@@ -1,7 +1,7 @@
 ---
 title: "美国数学思维启蒙练习册《Miss Giraffe math》~内容丰富，颜值满满"
 date: 2023-09-18 13:58:57
-tags: [数理思维, 英语启蒙]
+tags: [数理思维,英语启蒙,作业纸,数理]
 categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/09/18/美国数学思维启蒙练习册《miss-giraffe-math》内容丰富，颜值/

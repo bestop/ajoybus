@@ -1,7 +1,7 @@
 ---
 title: "波巴·费特之书 The Book of Boba Fett"
 date: 2022-02-02 20:06:57
-tags: [影视动漫]
+tags: [影视动漫,影视]
 categories: [影视动漫]
 published: true
 permalink: /2022/02/02/波巴·费特之书-the-book-of-boba-fett/

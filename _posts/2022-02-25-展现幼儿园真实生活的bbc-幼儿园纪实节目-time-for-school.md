@@ -1,7 +1,7 @@
 ---
 title: "展现幼儿园真实生活的BBC 幼儿园纪实节目 Time for School"
 date: 2022-02-25 13:46:46
-tags: [英语启蒙]
+tags: [英语启蒙,幼儿园,自然拼读,纪录片]
 categories: [英语启蒙]
 published: true
 permalink: /2022/02/25/展现幼儿园真实生活的bbc-幼儿园纪实节目-time-for-school/

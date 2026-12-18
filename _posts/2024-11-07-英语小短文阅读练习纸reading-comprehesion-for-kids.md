@@ -1,7 +1,7 @@
 ---
 title: "英语小短文阅读练习纸~Reading comprehesion for kids"
 date: 2024-11-07 19:58:35
-tags: [英语启蒙]
+tags: [英语启蒙,词汇,阅读理解,作业纸,动画]
 categories: [英语启蒙]
 published: true
 permalink: /2024/11/07/英语小短文阅读练习纸reading-comprehesion-for-kids/

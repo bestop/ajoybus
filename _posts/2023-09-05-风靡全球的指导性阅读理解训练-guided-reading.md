@@ -1,7 +1,7 @@
 ---
 title: "风靡全球的指导性阅读理解训练 Guided Reading"
 date: 2023-09-05 11:40:52
-tags: [英语启蒙]
+tags: [英语启蒙,小学,幼儿园,分级阅读,自然拼读,阅读理解,绘本,科普,数理]
 categories: [英语启蒙]
 published: true
 permalink: /2023/09/05/风靡全球的指导性阅读理解训练-guided-reading/

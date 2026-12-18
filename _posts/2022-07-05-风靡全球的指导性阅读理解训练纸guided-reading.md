@@ -1,7 +1,7 @@
 ---
 title: "风靡全球的指导性阅读理解训练纸Guided Reading"
 date: 2022-07-05 09:41:02
-tags: [英语启蒙]
+tags: [英语启蒙,小学,分级阅读,自然拼读,写作,阅读理解,作业纸,绘本]
 categories: [英语启蒙]
 published: true
 permalink: /2022/07/05/风靡全球的指导性阅读理解训练纸guided-reading/

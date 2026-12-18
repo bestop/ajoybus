@@ -1,7 +1,7 @@
 ---
 title: "史上最全万圣节资源来袭~Trick or Treat!?"
 date: 2023-11-01 11:58:10
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,阅读理解,作业纸,绘本,儿歌]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/11/01/史上最全万圣节资源来袭trick-or-treat/

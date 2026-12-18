@@ -24,6 +24,15 @@ layout: default
             <a href="{{ site.url }}/categories/#{{ cat }}" title="{{ cat }}">{{ cat }}</a>
           </span>
           {% endfor %}
+          {% assign cat_names = '英语启蒙,数理思维,原版教材,绘本童谣,文体科普,国学启蒙,影视动漫,经验分享' | split: ',' %}
+          {% for tag in page.tags %}
+          {% unless cat_names contains tag %}
+          <span class="meta-info">
+            <span class="octicon octicon-tag"></span>
+            <a href="{{ site.url }}/tags/#{{ tag }}" title="{{ tag }}">{{ tag }}</a>
+          </span>
+          {% endunless %}
+          {% endfor %}
           {% if site.word_count.enabled %}
           <span class="meta-info">
             <span class="octicon octicon-clock"></span>

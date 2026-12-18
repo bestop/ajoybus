@@ -1,7 +1,7 @@
 ---
 title: "超经典侦探科普动画《忙忙碌碌镇 Busytown Mysteries》"
 date: 2022-10-29 06:35:07
-tags: [影视动漫, 英语启蒙]
+tags: [影视动漫,英语启蒙,动画,科普]
 categories: [影视动漫, 英语启蒙]
 published: true
 permalink: /2022/10/29/超经典侦探科普动画《忙忙碌碌镇-busytown-mysteries》/

@@ -1,7 +1,7 @@
 ---
 title: "最萌原版英语启蒙教材 Super Safari &#8211; 让孩子爱上学英语"
 date: 2022-03-16 10:04:55
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,自然拼读,语法,作业纸,数理,运动]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/16/最萌原版英语启蒙教材-super-safari-让孩子爱上学英语/

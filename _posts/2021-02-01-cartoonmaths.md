@@ -1,7 +1,7 @@
 ---
 title: '看动画学奥数-激发孩子数学思维，让奥数不再遥不可及'
 date: 2021-02-01 10:43:43
-tags: [数理思维]
+tags: [数理思维,小学,中学,作业纸,动画,数理]
 categories: [数理思维]
 published: true
 hideInList: false

@@ -1,7 +1,7 @@
 ---
 title: "Compass英语挑战阅读练习Reading Challenge"
 date: 2022-03-16 11:45:44
-tags: [英语启蒙]
+tags: [英语启蒙,阅读理解]
 categories: [英语启蒙]
 published: true
 permalink: /2022/03/16/compass英语挑战阅读练习reading-challenge/

@@ -68,8 +68,12 @@ navs:
 #     label: 开源
 
   -
-    href: /wiki/
+    href: /tags/
     label: 频道
+
+  -
+    href: /wiki/
+    label: 栏目
 
   -
     href: /links/

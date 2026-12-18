@@ -1,7 +1,7 @@
 ---
 title: "探索频道儿童科普王牌节目《How it&#8217;s Made 造物小百科》，轻松成就科学小达人"
 date: 2024-03-15 13:49:15
-tags: [文体科普]
+tags: [文体科普,听力,纪录片,科普]
 categories: [文体科普]
 published: true
 permalink: /2024/03/15/探索频道儿童科普王牌节目《how-its-made-造物小百科》，/

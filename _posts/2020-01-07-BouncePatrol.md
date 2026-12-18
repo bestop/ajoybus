@@ -2,6 +2,7 @@
 layout: post
 title: Bounce Patrol Kids真人英语启蒙童谣歌曲
 categories: 英语启蒙
+tags: [英语启蒙,儿歌]
 description: 磨耳朵英语学习入门启蒙儿歌英文歌曲
 keywords: 英语, 动画
 ---

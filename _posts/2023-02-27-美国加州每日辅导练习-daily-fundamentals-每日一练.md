@@ -1,7 +1,7 @@
 ---
 title: "美国加州每日辅导练习 Daily Fundamentals 每日一练"
 date: 2023-02-27 16:15:21
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,自然拼读,作业纸,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/02/27/美国加州每日辅导练习-daily-fundamentals-每日一练/

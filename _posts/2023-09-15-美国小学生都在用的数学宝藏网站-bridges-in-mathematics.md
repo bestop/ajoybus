@@ -1,7 +1,7 @@
 ---
 title: "美国小学生都在用的数学宝藏网站 Bridges in Mathematics"
 date: 2023-09-15 10:40:08
-tags: [数理思维, 英语启蒙]
+tags: [数理思维,英语启蒙,小学,幼儿园,作业纸,绘本,数理]
 categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/09/15/美国小学生都在用的数学宝藏网站-bridges-in-mathematics/

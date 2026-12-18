@@ -1,7 +1,7 @@
 ---
 title: "国际公认最强的新加坡数学教材《Must Know Maths》，培养数学思维的建模法！"
 date: 2022-08-18 15:16:48
-tags: [原版教材, 数理思维]
+tags: [原版教材,数理思维,小学,幼儿园,作业纸,数理]
 categories: [原版教材, 数理思维]
 published: true
 permalink: /2022/08/18/国际公认最强的新加坡数学教材《must-know-maths》，培养数/

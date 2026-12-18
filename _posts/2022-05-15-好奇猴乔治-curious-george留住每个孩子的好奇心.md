@@ -1,7 +1,7 @@
 ---
 title: "好奇猴乔治 Curious George,留住每个孩子的好奇心"
 date: 2022-05-15 19:19:30
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本,动画,影视]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/05/15/好奇猴乔治-curious-george留住每个孩子的好奇心/

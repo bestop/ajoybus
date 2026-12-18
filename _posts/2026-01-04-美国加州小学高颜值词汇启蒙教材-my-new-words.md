@@ -1,7 +1,7 @@
 ---
 title: "美国加州小学高颜值词汇启蒙教材-My new words"
 date: 2026-01-04 13:59:37
-tags: [英语启蒙]
+tags: [英语启蒙,小学,幼儿园,高频词,词汇,作业纸,绘本,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2026/01/04/美国加州小学高颜值词汇启蒙教材-my-new-words/

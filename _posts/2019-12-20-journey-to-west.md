@@ -2,6 +2,7 @@
 layout: post
 title: Little Fox英文版西游记
 categories: 英语启蒙
+tags: [英语启蒙,绘本,动画]
 description: 
 keywords: 英语, 动画
 ---

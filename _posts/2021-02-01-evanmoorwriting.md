@@ -1,7 +1,7 @@
 ---
 title: '美国老师都在教的写作训练法，让你轻松写出英语满分作文'
 date: 2021-02-01 10:43:43
-tags: [英语启蒙]
+tags: [英语启蒙,写作,作业纸]
 categories: [英语启蒙]
 published: true
 hideInList: false

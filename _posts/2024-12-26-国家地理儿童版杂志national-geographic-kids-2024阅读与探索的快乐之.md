@@ -1,7 +1,7 @@
 ---
 title: "国家地理儿童版杂志National Geographic Kids 2024~阅读与探索的快乐之旅"
 date: 2024-12-26 16:09:36
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,杂志,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/12/26/国家地理儿童版杂志national-geographic-kids-2024阅读与探索的快乐之/

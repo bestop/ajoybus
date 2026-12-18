@@ -1,7 +1,7 @@
 ---
 title: "火爆全网的启蒙开口神器，流利阅读海报 Reading Fluency"
 date: 2023-06-09 14:51:23
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读]
 categories: [英语启蒙]
 published: true
 permalink: /2023/06/09/火爆全网的启蒙开口神器，流利阅读海报-reading-fluency/

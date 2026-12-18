@@ -1,7 +1,7 @@
 ---
 title: "Phonics Tales 自然拼读主题故事书"
 date: 2022-03-02 15:55:34
-tags: [英语启蒙]
+tags: [英语启蒙,小学,幼儿园,自然拼读,绘本,儿歌,故事]
 categories: [英语启蒙]
 published: true
 permalink: /2022/03/02/phonics-tales-自然拼读主题故事书/

@@ -1,7 +1,7 @@
 ---
 title: "超赞的美国公立小学数学练习册Everyday Mathematics~有效培养数感"
 date: 2022-05-07 21:26:02
-tags: [数理思维]
+tags: [数理思维,小学,作业纸,数理]
 categories: [数理思维]
 published: true
 permalink: /2022/05/07/超赞的美国公立小学数学练习册everyday-mathematics有效培养数/

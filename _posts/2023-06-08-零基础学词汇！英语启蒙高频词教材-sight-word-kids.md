@@ -1,7 +1,7 @@
 ---
 title: "零基础学词汇！英语启蒙高频词教材 Sight word kids"
 date: 2023-06-08 14:27:04
-tags: [英语启蒙]
+tags: [英语启蒙,幼儿园,分级阅读,自然拼读,高频词,词汇,作业纸,绘本,儿歌]
 categories: [英语启蒙]
 published: true
 permalink: /2023/06/08/零基础学词汇！英语启蒙高频词教材-sight-word-kids/

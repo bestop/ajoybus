@@ -1,7 +1,7 @@
 ---
 title: "培生爆红的顶级教材Big Science系列"
 date: 2022-03-02 10:14:23
-tags: [原版教材, 文体科普, 英语启蒙]
+tags: [原版教材,文体科普,英语启蒙,科普,小学]
 categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2022/03/02/培生爆红的顶级教材big-science系列/

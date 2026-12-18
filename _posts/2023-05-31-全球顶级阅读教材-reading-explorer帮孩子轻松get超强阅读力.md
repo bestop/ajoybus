@@ -1,7 +1,7 @@
 ---
 title: "全球顶级阅读教材 Reading Explorer,帮孩子轻松get超强阅读力"
 date: 2023-05-31 15:07:40
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,分级阅读,听力,阅读理解,绘本,杂志,科普]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/05/31/全球顶级阅读教材-reading-explorer帮孩子轻松get超强阅读力/

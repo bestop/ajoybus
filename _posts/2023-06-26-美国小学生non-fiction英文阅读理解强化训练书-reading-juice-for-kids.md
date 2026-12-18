@@ -1,7 +1,7 @@
 ---
 title: "美国小学生Non-fiction英文阅读理解强化训练书 Reading Juice For Kids"
 date: 2023-06-26 10:50:00
-tags: [英语启蒙]
+tags: [英语启蒙,小学,阅读理解,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2023/06/26/美国小学生non-fiction英文阅读理解强化训练书-reading-juice-for-kids/

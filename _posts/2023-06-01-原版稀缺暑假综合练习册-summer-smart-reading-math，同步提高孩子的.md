@@ -1,7 +1,7 @@
 ---
 title: "原版稀缺暑假综合练习册 Summer Smart Reading &#038; Math，同步提高孩子的阅读和数学水平"
 date: 2023-06-01 15:49:59
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,自然拼读,阅读理解,作业纸,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/06/01/原版稀缺暑假综合练习册-summer-smart-reading-math，同步提高孩子的/

@@ -1,7 +1,7 @@
 ---
 title: "澳洲逻辑思维启蒙练习纸-ABC Math seeds~兼具数学和英语双料启蒙"
 date: 2023-07-31 13:52:40
-tags: [数理思维, 英语启蒙]
+tags: [数理思维,英语启蒙,小学,幼儿园,写作,作业纸,数理]
 categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2023/07/31/澳洲逻辑思维启蒙练习纸-abc-math-seeds兼具数学和英语双料/

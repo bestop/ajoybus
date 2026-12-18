@@ -1,7 +1,7 @@
 ---
 title: "DK help your kids With 帮助孩子系列 11册原生PDF"
 date: 2022-12-09 15:09:58
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,科普,数理]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/12/09/dk-help-your-kids-with-帮助孩子系列-11册原生pdf/

@@ -1,7 +1,7 @@
 ---
 title: "火遍欧美的科普红人&#8221;SCIENCE BOB&#8221;力作 Nick and Tesla Series~专为好奇孩子打造的最佳科学故事书"
 date: 2024-03-29 15:23:16
-tags: [英语启蒙]
+tags: [英语启蒙,故事,科普,数理]
 categories: [英语启蒙]
 published: true
 permalink: /2024/03/29/火遍欧美的科普红人science-bob力作-nick-and-tesla-series专为好奇孩子打/

@@ -1,7 +1,7 @@
 ---
 title: "风靡全球的小公主系列 Little Princess 动画+绘本"
 date: 2023-04-20 15:35:07
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,口语,绘本,动画,影视]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/04/20/风靡全球的小公主系列-little-princess-动画绘本/

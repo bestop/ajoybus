@@ -1,7 +1,7 @@
 ---
 title: "读故事记词汇 Alpha tales 学乐字母故事书"
 date: 2022-03-02 15:57:36
-tags: [英语启蒙]
+tags: [英语启蒙,词汇,绘本,故事,语文]
 categories: [英语启蒙]
 published: true
 permalink: /2022/03/02/读故事记词汇-alpha-tales-学乐字母故事书/

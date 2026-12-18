@@ -1,7 +1,7 @@
 ---
 title: "BBC低幼科普动画《Tiny Wonders小奇迹》"
 date: 2022-07-09 07:11:00
-tags: [文体科普]
+tags: [文体科普,动画,科普]
 categories: [文体科普]
 published: true
 permalink: /2022/07/09/bbc低幼科普动画《tiny-wonders小奇迹》/

@@ -1,7 +1,7 @@
 ---
 title: "YouTube爆款科普动画MinuteEarth~用动画讲透地球奥秘"
 date: 2025-04-17 16:22:30
-tags: [文体科普]
+tags: [文体科普,动画,科普,数理]
 categories: [文体科普]
 published: true
 permalink: /2025/04/17/youtube爆款科普动画minuteearth用动画讲透地球奥秘/

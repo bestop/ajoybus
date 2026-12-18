@@ -1,7 +1,7 @@
 ---
 title: "奥运主题动画《olympic champion》"
 date: 2022-02-06 14:55:14
-tags: [文体科普]
+tags: [文体科普,小学,绘本,儿歌,动画,运动]
 categories: [文体科普]
 published: true
 permalink: /2022/02/06/奥运主题动画《olympic-champion》/

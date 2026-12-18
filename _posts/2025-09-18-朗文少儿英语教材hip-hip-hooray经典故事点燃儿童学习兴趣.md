@@ -1,7 +1,7 @@
 ---
 title: "朗文少儿英语教材Hip Hip Hooray~经典故事点燃儿童学习兴趣"
 date: 2025-09-18 14:16:10
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,自然拼读,故事]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/09/18/朗文少儿英语教材hip-hip-hooray经典故事点燃儿童学习兴趣/

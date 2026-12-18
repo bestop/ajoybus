@@ -1,7 +1,7 @@
 ---
 title: "培生旗舰少儿英语教材 Big English，堪称完美学术性国际教育教材！"
 date: 2024-08-12 13:56:38
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,自然拼读,语法,写作,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/08/12/培生旗舰少儿英语教材-big-english，堪称完美学术性国际/

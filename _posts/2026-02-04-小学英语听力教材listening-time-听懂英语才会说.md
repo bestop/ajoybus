@@ -1,7 +1,7 @@
 ---
 title: "小学英语听力教材Listening Time-听懂英语才会说"
 date: 2026-02-04 15:26:48
-tags: [英语启蒙]
+tags: [英语启蒙,小学,高频词,口语,听力,阅读理解,作业纸,动画,运动]
 categories: [英语启蒙]
 published: true
 permalink: /2026/02/04/小学英语听力教材listening-time-听懂英语才会说/

@@ -1,7 +1,7 @@
 ---
 title: "Compass英语综合读写教材 Integrate Reading Writing"
 date: 2022-04-21 16:37:30
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,高频词,词汇,写作,阅读理解,作业纸,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/04/21/compass英语综合读写教材-integrate-reading-writing/

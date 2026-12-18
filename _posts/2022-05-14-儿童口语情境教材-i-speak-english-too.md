@@ -1,7 +1,7 @@
 ---
 title: "儿童口语情境教材-I Speak English Too"
 date: 2022-05-14 13:21:34
-tags: [英语启蒙]
+tags: [英语启蒙,口语]
 categories: [英语启蒙]
 published: true
 permalink: /2022/05/14/儿童口语情境教材-i-speak-english-too/

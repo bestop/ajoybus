@@ -1,7 +1,7 @@
 ---
 title: "Anima Phonics 自然拼读教材+练习纸+精美海报+互动游戏+闪卡"
 date: 2022-07-05 16:53:44
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,高频词,作业纸,儿歌]
 categories: [英语启蒙]
 published: true
 permalink: /2022/07/05/anima-phonics-自然拼读教材练习纸精美海报互动游戏闪卡/

@@ -1,7 +1,7 @@
 ---
 title: "史上最有趣的真人外教自然拼读动画儿歌《Hello Carrie》，后悔没早点让娃看！"
 date: 2023-04-07 13:50:57
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,词汇,作业纸,儿歌,动画]
 categories: [英语启蒙]
 published: true
 permalink: /2023/04/07/史上最有趣的真人外教自然拼读动画儿歌《hello-carrie》/

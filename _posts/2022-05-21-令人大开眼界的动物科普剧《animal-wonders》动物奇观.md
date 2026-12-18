@@ -1,7 +1,7 @@
 ---
 title: "令人大开眼界的动物科普剧《Animal Wonders》动物奇观"
 date: 2022-05-21 16:28:13
-tags: [影视动漫, 英语启蒙]
+tags: [影视动漫,英语启蒙,词汇,动画,纪录片,科普]
 categories: [影视动漫, 英语启蒙]
 published: true
 permalink: /2022/05/21/令人大开眼界的动物科普剧《animal-wonders》动物奇观/

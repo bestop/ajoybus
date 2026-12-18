@@ -1,7 +1,7 @@
 ---
 title: "打通自然拼读到绘本阅读-幼儿阅读启蒙教材Reading sketch starter"
 date: 2024-12-02 10:59:13
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,分级阅读,自然拼读,词汇,阅读理解,作业纸,绘本]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/12/02/打通自然拼读到绘本阅读-幼儿阅读启蒙教材reading-sketch-starter/

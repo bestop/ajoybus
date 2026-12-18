@@ -1,7 +1,7 @@
 ---
 title: "超受欢迎的爆笑漫画小说《My Weird School 疯狂学校》"
 date: 2022-04-03 13:24:03
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,小学,中学,分级阅读,词汇,历史]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/04/03/超受欢迎的爆笑漫画小说《my-weird-school-疯狂学校》/

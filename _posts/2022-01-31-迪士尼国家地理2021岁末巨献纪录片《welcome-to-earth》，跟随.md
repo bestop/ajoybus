@@ -1,7 +1,7 @@
 ---
 title: "迪士尼+国家地理2021岁末巨献纪录片《Welcome to Earth》，跟随威尔史密斯看地球！"
 date: 2022-01-31 11:17:32
-tags: [文体科普]
+tags: [文体科普,影视,纪录片,科普]
 categories: [文体科普]
 published: true
 permalink: /2022/01/31/迪士尼国家地理2021岁末巨献纪录片《welcome-to-earth》，跟随/

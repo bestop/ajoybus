@@ -1,7 +1,7 @@
 ---
 title: "BBC神级科普纪录片-《Do You Know》"
 date: 2022-03-17 16:21:38
-tags: [文体科普]
+tags: [文体科普,动画,纪录片,科普,运动]
 categories: [文体科普]
 published: true
 permalink: /2022/03/17/bbc神级科普纪录片-《do-you-know》/

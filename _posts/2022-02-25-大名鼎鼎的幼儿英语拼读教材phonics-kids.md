@@ -1,7 +1,7 @@
 ---
 title: "大名鼎鼎的幼儿英语拼读教材Phonics Kids"
 date: 2022-02-25 12:55:05
-tags: [数理思维, 英语启蒙]
+tags: [数理思维,英语启蒙,小学,幼儿园,自然拼读,儿歌,动画,语文,运动]
 categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2022/02/25/大名鼎鼎的幼儿英语拼读教材phonics-kids/

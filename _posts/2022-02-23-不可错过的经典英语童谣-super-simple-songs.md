@@ -1,7 +1,7 @@
 ---
 title: "不可错过的经典英语童谣 Super Simple Songs!"
 date: 2022-02-23 14:21:39
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,自然拼读,听力,儿歌,动画]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/02/23/不可错过的经典英语童谣-super-simple-songs/

@@ -1,7 +1,7 @@
 ---
 title: '单词归类，让孩子轻松掌握500+词汇'
 date: 2021-02-02 10:43:43
-tags: [英语启蒙]
+tags: [英语启蒙,词汇,阅读理解]
 categories: [英语启蒙]
 published: true
 hideInList: false

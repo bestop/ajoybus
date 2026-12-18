@@ -1,7 +1,7 @@
 ---
 title: '美国老师都推荐的阅读理解题卡练习纸'
 date: 2021-02-01 10:43:43
-tags: [英语启蒙]
+tags: [英语启蒙,小学,自然拼读,高频词,词汇,阅读理解,作业纸,儿歌,数理]
 categories: [英语启蒙]
 published: true
 hideInList: false

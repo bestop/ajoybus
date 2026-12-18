@@ -1,7 +1,7 @@
 ---
 title: "美国国家地理National Geographic杂志 2022~与世界同步学习地道英语"
 date: 2023-01-02 15:43:33
-tags: [英语启蒙]
+tags: [英语启蒙,小学,词汇,杂志,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2023/01/02/美国国家地理national-geographic杂志-2022与世界同步学习地道英语/

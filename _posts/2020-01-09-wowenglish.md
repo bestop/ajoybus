@@ -2,6 +2,7 @@
 layout: post
 title: Wow English TV史蒂夫Steve和小鸟Maggie少儿趣味启蒙学英语
 categories: 英语启蒙
+tags: [英语启蒙,小学,幼儿园,绘本,运动]
 description: 磨耳朵英语学习入门启蒙儿歌英文歌曲
 keywords: 英语, 动画
 ---

@@ -1,7 +1,7 @@
 ---
 title: "牛津经典幼儿英语教材 Show and Tell"
 date: 2022-06-27 11:09:34
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,儿歌,动画,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/06/27/牛津经典幼儿英语教材-show-and-tell/

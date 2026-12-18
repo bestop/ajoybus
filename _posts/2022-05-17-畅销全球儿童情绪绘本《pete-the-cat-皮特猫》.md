@@ -1,7 +1,7 @@
 ---
 title: "畅销全球儿童情绪绘本《Pete the Cat 皮特猫》"
 date: 2022-05-17 22:55:32
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/05/17/畅销全球儿童情绪绘本《pete-the-cat-皮特猫》/

@@ -2,6 +2,7 @@
 layout: post
 title: MathStart数学启蒙(1-3辑）高清PDF63本！既学英语又启蒙数学
 categories: 数理思维
+tags: [数理思维,绘本,数理]
 description: 
 keywords: 数学, 绘本
 ---

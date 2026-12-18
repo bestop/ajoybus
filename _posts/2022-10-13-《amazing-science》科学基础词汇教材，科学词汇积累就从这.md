@@ -1,7 +1,7 @@
 ---
 title: "《Amazing Science》科学基础词汇教材，科学词汇积累就从这里开始！"
 date: 2022-10-13 11:05:14
-tags: [英语启蒙]
+tags: [英语启蒙,小学,词汇,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2022/10/13/《amazing-science》科学基础词汇教材，科学词汇积累就从这/

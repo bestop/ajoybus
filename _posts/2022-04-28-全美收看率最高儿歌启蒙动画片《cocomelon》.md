@@ -1,7 +1,7 @@
 ---
 title: "全美收看率最高儿歌启蒙动画片《Cocomelon》"
 date: 2022-04-28 12:05:45
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,儿歌,动画]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/04/28/全美收看率最高儿歌启蒙动画片《cocomelon》/

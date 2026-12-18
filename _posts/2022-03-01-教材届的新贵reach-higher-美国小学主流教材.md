@@ -1,7 +1,7 @@
 ---
 title: "教材届的新贵Reach Higher-美国小学主流教材"
 date: 2022-03-01 09:47:48
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,自然拼读,高频词,语法,写作,儿歌,科普]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/01/教材届的新贵reach-higher-美国小学主流教材/

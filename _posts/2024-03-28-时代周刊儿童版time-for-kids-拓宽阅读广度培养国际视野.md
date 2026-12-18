@@ -1,7 +1,7 @@
 ---
 title: "时代周刊儿童版~Time for Kids 拓宽阅读广度,培养国际视野"
 date: 2024-03-28 18:26:21
-tags: [英语启蒙]
+tags: [英语启蒙,杂志,科普,数理,运动]
 categories: [英语启蒙]
 published: true
 permalink: /2024/03/28/时代周刊儿童版time-for-kids-拓宽阅读广度培养国际视野/

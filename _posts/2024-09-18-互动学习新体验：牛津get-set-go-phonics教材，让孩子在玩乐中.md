@@ -1,7 +1,7 @@
 ---
 title: "互动学习新体验：牛津Get Set, Go! Phonics教材，让孩子在玩乐中掌握自然拼读"
 date: 2024-09-18 13:10:29
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,自然拼读,儿歌]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/09/18/互动学习新体验：牛津get-set-go-phonics教材，让孩子在玩乐中/

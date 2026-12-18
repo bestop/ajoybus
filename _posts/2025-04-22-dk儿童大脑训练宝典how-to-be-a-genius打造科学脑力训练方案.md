@@ -1,7 +1,7 @@
 ---
 title: "DK儿童大脑训练宝典How to be a GENIUS~打造科学脑力训练方案"
 date: 2025-04-22 14:30:37
-tags: [原版教材, 文体科普, 英语启蒙]
+tags: [原版教材,文体科普,英语启蒙,科普,数理]
 categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2025/04/22/dk儿童大脑训练宝典how-to-be-a-genius打造科学脑力训练方案/

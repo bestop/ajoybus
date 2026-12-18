@@ -1,7 +1,7 @@
 ---
 title: "中小学生创意写作训练教材《Write Right》小初高全三级，让英文写作变得如此简单！"
 date: 2023-02-15 15:50:44
-tags: [英语启蒙]
+tags: [英语启蒙,小学,写作,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2023/02/15/中小学生创意写作训练教材《write-right》小初高全三级，/

@@ -1,7 +1,7 @@
 ---
 title: "经典高频词练习纸Sight Word Super Stars全5册，好用到爆！"
 date: 2023-09-14 14:38:02
-tags: [英语启蒙]
+tags: [英语启蒙,高频词,作业纸,语文]
 categories: [英语启蒙]
 published: true
 permalink: /2023/09/14/经典高频词练习纸sight-word-super-stars全5册，好用到爆！/

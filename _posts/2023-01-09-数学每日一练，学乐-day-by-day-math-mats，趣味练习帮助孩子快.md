@@ -1,7 +1,7 @@
 ---
 title: "数学每日一练，学乐 Day-by-Day Math Mats，趣味练习帮助孩子快速掌握数学技巧！"
 date: 2023-01-09 16:48:16
-tags: [数理思维]
+tags: [数理思维,小学,作业纸,数理]
 categories: [数理思维]
 published: true
 permalink: /2023/01/09/数学每日一练，学乐-day-by-day-math-mats，趣味练习帮助孩子快/

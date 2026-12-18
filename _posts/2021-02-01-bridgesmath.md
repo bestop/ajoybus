@@ -1,7 +1,7 @@
 ---
 title: '美国小学生都在用的数学宝藏网站'
 date: 2021-02-01 10:43:43
-tags: [数理思维]
+tags: [数理思维,小学,幼儿园,作业纸,绘本,数理]
 categories: [数理思维]
 published: true
 hideInList: false

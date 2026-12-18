@@ -1,7 +1,7 @@
 ---
 title: "4000 Essential English Words全套资源，最核心的4000个单词都在这里！"
 date: 2022-02-13 15:02:41
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,词汇,阅读理解]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/13/4000-essential-english-words全套资源，最核心的4000个单词都在这里！/

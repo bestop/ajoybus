@@ -1,7 +1,7 @@
 ---
 title: "剑桥科学启蒙教材 Cambridge Science Path~用科学思维点亮未来"
 date: 2025-09-22 15:05:38
-tags: [文体科普]
+tags: [文体科普,小学,中学,杂志,科普,数理]
 categories: [文体科普]
 published: true
 permalink: /2025/09/22/剑桥科学启蒙教材-cambridge-science-path用科学思维点亮未来/

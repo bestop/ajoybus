@@ -1,7 +1,7 @@
 ---
 title: "英语科学启蒙活动作业纸 preschool science worksheets~"
 date: 2022-10-18 15:26:34
-tags: [文体科普]
+tags: [文体科普,幼儿园,作业纸,科普]
 categories: [文体科普]
 published: true
 permalink: /2022/10/18/英语科学启蒙活动作业纸-preschool-science-worksheets/

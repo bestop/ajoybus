@@ -1,7 +1,7 @@
 ---
 title: "香港朗文幼儿园英语教材New Pre-school Longman Elect"
 date: 2022-02-28 16:54:35
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,幼儿园,自然拼读,高频词,儿歌,语文]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/28/香港朗文幼儿园英语教材new-pre-school-longman-elect/

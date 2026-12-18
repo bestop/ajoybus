@@ -2,6 +2,7 @@
 layout: post
 title: Super JoJo - 超级宝贝JOJO儿童动画歌谣英语启蒙
 categories: 英语启蒙
+tags: [英语启蒙,儿歌,动画]
 description: Nursery Rhymes 磨耳朵英语学习入门启蒙儿歌英文歌曲
 keywords: 英语, 动画
 ---

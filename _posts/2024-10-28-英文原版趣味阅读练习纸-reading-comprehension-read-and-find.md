@@ -1,7 +1,7 @@
 ---
 title: "英文原版趣味阅读练习纸 Reading Comprehension Read and Find"
 date: 2024-10-28 15:03:48
-tags: [英语启蒙]
+tags: [英语启蒙,阅读理解,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2024/10/28/英文原版趣味阅读练习纸-reading-comprehension-read-and-find/

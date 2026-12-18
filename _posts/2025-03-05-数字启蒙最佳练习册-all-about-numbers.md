@@ -1,7 +1,7 @@
 ---
 title: "数字启蒙最佳练习册 All About Numbers"
 date: 2025-03-05 21:12:02
-tags: [数理思维]
+tags: [数理思维,小学,作业纸,动画,数理]
 categories: [数理思维]
 published: true
 permalink: /2025/03/05/数字启蒙最佳练习册-all-about-numbers/

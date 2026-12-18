@@ -1,7 +1,7 @@
 ---
 title: "DK 2022最新儿童科普百科 DK It&#8217;s a Wonderful World 美妙的世界"
 date: 2022-12-11 07:55:42
-tags: [文体科普, 绘本童谣]
+tags: [文体科普,绘本童谣,科普]
 categories: [文体科普, 绘本童谣]
 published: true
 permalink: /2022/12/11/dk-2022最新儿童科普百科-dk-its-a-wonderful-world-美妙的世界/

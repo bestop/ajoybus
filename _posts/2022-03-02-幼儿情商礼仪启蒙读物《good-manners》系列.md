@@ -1,7 +1,7 @@
 ---
 title: "幼儿情商礼仪启蒙读物《Good Manners》系列"
 date: 2022-03-02 11:22:15
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/03/02/幼儿情商礼仪启蒙读物《good-manners》系列/

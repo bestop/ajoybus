@@ -1,7 +1,7 @@
 ---
 title: "攻破KET考试核心词！《Boost Your Vocabulary》，用有趣方式练习单词，让娃词汇暴增~"
 date: 2023-12-21 18:12:37
-tags: [英语启蒙]
+tags: [英语启蒙,词汇]
 categories: [英语启蒙]
 published: true
 permalink: /2023/12/21/攻破ket考试核心词！《boost-your-vocabulary》，用有趣方式练习单/

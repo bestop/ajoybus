@@ -1,7 +1,7 @@
 ---
 title: "渐进式自然拼读系列教程kiz phonics，图解记忆结合练习实践！"
 date: 2023-12-06 10:51:33
-tags: [英语启蒙]
+tags: [英语启蒙,幼儿园,自然拼读,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2023/12/06/渐进式自然拼读系列教程kiz-phonics，图解记忆结合练习实/

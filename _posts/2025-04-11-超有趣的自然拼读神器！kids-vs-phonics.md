@@ -1,7 +1,7 @@
 ---
 title: "超有趣的自然拼读神器！Kids VS Phonics"
 date: 2025-04-11 15:38:59
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,词汇,动画]
 categories: [英语启蒙]
 published: true
 permalink: /2025/04/11/超有趣的自然拼读神器！kids-vs-phonics/

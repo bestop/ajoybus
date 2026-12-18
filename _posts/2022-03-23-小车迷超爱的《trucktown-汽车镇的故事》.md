@@ -1,7 +1,7 @@
 ---
 title: "小车迷超爱的《Trucktown 汽车镇的故事》"
 date: 2022-03-23 11:38:45
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本,动画,故事]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/03/23/小车迷超爱的《trucktown-汽车镇的故事》/

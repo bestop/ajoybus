@@ -1,7 +1,7 @@
 ---
 title: "备考剑少，KET与PET的不二之选！剑桥少儿综合教材 Cambridge Primary Path"
 date: 2023-04-26 14:23:21
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,高频词,语法,写作,口语,听力,阅读理解,作业纸,动画]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/04/26/备考剑少，ket与pet的不二之选！剑桥少儿综合教材-cambridge-p-2/

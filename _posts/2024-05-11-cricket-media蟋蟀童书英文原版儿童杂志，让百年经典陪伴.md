@@ -1,7 +1,7 @@
 ---
 title: "Cricket Media蟋蟀童书英文原版儿童杂志，让百年经典陪伴孩子长大！"
 date: 2024-05-11 11:51:33
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,小学,分级阅读,儿歌,杂志]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2024/05/11/cricket-media蟋蟀童书英文原版儿童杂志，让百年经典陪伴/

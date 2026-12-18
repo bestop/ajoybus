@@ -1,7 +1,7 @@
 ---
 title: "美国顶级科学教材science fusion"
 date: 2022-02-16 09:49:04
-tags: [原版教材, 文体科普, 英语启蒙]
+tags: [原版教材,文体科普,英语启蒙,分级阅读,科普,数理]
 categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2022/02/16/美国顶级科学教材science-fusion/

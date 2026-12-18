@@ -1,7 +1,7 @@
 ---
 title: "幼儿英语启蒙阅读系列 Reading for every child"
 date: 2022-04-08 14:06:07
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读]
 categories: [英语启蒙]
 published: true
 permalink: /2022/04/08/幼儿英语启蒙阅读系列-reading-for-every-child/

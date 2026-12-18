@@ -1,7 +1,7 @@
 ---
 title: "纽约时报推荐最佳英文绘本~How to Catch系列"
 date: 2022-07-21 12:44:39
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2022/07/21/纽约时报推荐最佳英文绘本how-to-catch系列/

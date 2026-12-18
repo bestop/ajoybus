@@ -1,7 +1,7 @@
 ---
 title: "养育孩子的15本高分人生教科书"
 date: 2022-01-26 11:27:56
-tags: [数理思维]
+tags: [数理思维,绘本,科普]
 categories: [数理思维]
 published: true
 permalink: /2022/01/26/hello-world/

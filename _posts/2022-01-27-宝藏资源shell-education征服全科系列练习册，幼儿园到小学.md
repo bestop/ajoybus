@@ -1,7 +1,7 @@
 ---
 title: "宝藏资源~Shell Education征服全科系列练习册，幼儿园到小学全七册"
 date: 2022-01-27 16:57:43
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,幼儿园,分级阅读,作业纸,数理,语文]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/01/27/宝藏资源shell-education征服全科系列练习册，幼儿园到小学/

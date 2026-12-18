@@ -1,7 +1,7 @@
 ---
 title: "TED-ed科普动画系列《Awesome Nature 了不起的自然》"
 date: 2022-04-27 17:20:24
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,动画,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/04/27/ted-ed科普动画系列《awesome-nature-了不起的自然》/

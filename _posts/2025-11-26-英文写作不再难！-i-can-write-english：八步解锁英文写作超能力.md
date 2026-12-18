@@ -1,7 +1,7 @@
 ---
 title: "英文写作不再难！ I Can Write English：八步解锁英文写作超能力"
 date: 2025-11-26 10:04:45
-tags: [英语启蒙]
+tags: [英语启蒙,小学,写作,听力,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2025/11/26/英文写作不再难！-i-can-write-english：八步解锁英文写作超能力/

@@ -1,7 +1,7 @@
 ---
 title: "DK精品 每天学5个单词 English for Everyone Junior &#8211; 5 Words a Day"
 date: 2023-11-03 15:04:00
-tags: [英语启蒙]
+tags: [英语启蒙,小学,词汇,运动]
 categories: [英语启蒙]
 published: true
 permalink: /2023/11/03/dk精品-每天学5个单词-english-for-everyone-junior-5-words-a-day/

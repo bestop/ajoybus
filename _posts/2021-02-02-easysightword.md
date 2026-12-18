@@ -1,7 +1,7 @@
 ---
 title: '高频词外教精讲47集，让孩子轻松突破220词！'
 date: 2021-02-02 10:43:43
-tags: [英语启蒙,自然拼读]
+tags: [英语启蒙,自然拼读,高频词,听力]
 categories: [英语启蒙]
 published: true
 hideInList: false

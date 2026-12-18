@@ -1,7 +1,7 @@
 ---
 title: "香港小学教材: 朗文英语Welcome to English"
 date: 2022-02-28 15:30:30
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,幼儿园,自然拼读,语法,听力,作业纸,儿歌]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/28/香港小学教材-朗文英语welcome-to-english/

@@ -1,7 +1,7 @@
 ---
 title: "学乐英文桥梁书《Dragon Tales 胖恐龙》"
 date: 2025-09-16 16:17:36
-tags: [绘本童谣]
+tags: [绘本童谣,绘本,科普]
 categories: [绘本童谣]
 published: true
 permalink: /2025/09/16/学乐英文桥梁书《dragon-tales-胖恐龙》/

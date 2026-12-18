@@ -1,7 +1,7 @@
 ---
 title: "儿童学校生活情景短剧Speak Well In 60 Days，60天英语脱口而出~"
 date: 2023-10-09 15:33:17
-tags: [英语启蒙]
+tags: [英语启蒙,口语,动画]
 categories: [英语启蒙]
 published: true
 permalink: /2023/10/09/儿童学校生活情景短剧speak-well-in-60-days，60天英语脱口而出/

@@ -1,7 +1,7 @@
 ---
 title: "培生原版高中英语教材 Pearson High Note~开启全球视野，塑造未来精英"
 date: 2025-11-27 13:25:15
-tags: [原版教材]
+tags: [原版教材,中学]
 categories: [原版教材]
 published: true
 permalink: /2025/11/27/培生原版高中英语教材-pearson-high-note开启全球视野，塑造未/

@@ -1,7 +1,7 @@
 ---
 title: "稀缺资源 I 牛津英语词汇 Oxford Word Skills"
 date: 2022-03-18 10:53:05
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,词汇,听力]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/18/稀缺资源-i-牛津英语词汇-oxford-word-skills/

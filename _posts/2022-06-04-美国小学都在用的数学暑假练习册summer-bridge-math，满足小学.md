@@ -1,7 +1,7 @@
 ---
 title: "美国小学都在用的数学暑假练习册Summer Bridge Math，满足小学各个阶段的数学学习需求"
 date: 2022-06-04 14:03:00
-tags: [数理思维]
+tags: [数理思维,小学,作业纸,数理]
 categories: [数理思维]
 published: true
 permalink: /2022/06/04/美国小学都在用的数学暑假练习册summer-bridge-math，满足小学/

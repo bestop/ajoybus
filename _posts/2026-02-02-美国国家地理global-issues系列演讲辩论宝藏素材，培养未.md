@@ -1,7 +1,7 @@
 ---
 title: "美国国家地理GLOBAL ISSUES系列~演讲辩论宝藏素材，培养未来世界领袖！"
 date: 2026-02-02 14:11:50
-tags: [原版教材]
+tags: [原版教材,小学,阅读理解,科普]
 categories: [原版教材]
 published: true
 permalink: /2026/02/02/美国国家地理global-issues系列演讲辩论宝藏素材，培养未/

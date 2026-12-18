@@ -1,7 +1,7 @@
 ---
 title: "国家地理英语听力教材 Listening &#038; Notetaking Skills"
 date: 2023-02-22 13:04:56
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,中学,口语,听力,科普]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/02/22/国家地理英语听力教材-listening-notetaking-skills/

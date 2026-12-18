@@ -1,7 +1,7 @@
 ---
 title: "超棒的英文句子改错作业纸~Fix it Up Sentences The Bundle"
 date: 2022-07-19 16:47:42
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,高频词,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2022/07/19/超棒的英文句子改错作业纸fix-it-up-sentences-the-bundle/

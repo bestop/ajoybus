@@ -1,7 +1,7 @@
 ---
 title: "TED科普系列动画《How Things Work》，带孩子了解万物运转原理"
 date: 2024-04-26 11:34:20
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,动画,杂志,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/04/26/ted科普系列动画《how-things-work》，带孩子了解万物运转原理/

@@ -1,7 +1,7 @@
 ---
 title: "提高科学素养，阅读科学好书~加州科普教材《Read and Understand Science》"
 date: 2023-05-11 15:30:50
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,自然拼读,写作,阅读理解,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2023/05/11/提高科学素养，阅读科学好书加州科普教材《read-and-understand/

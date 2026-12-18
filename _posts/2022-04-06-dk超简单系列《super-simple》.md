@@ -1,7 +1,7 @@
 ---
 title: "DK超简单系列《Super simple》"
 date: 2022-04-06 11:18:39
-tags: [文体科普]
+tags: [文体科普,数理]
 categories: [文体科普]
 published: true
 permalink: /2022/04/06/dk超简单系列《super-simple》/

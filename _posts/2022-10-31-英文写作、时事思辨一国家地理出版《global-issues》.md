@@ -1,7 +1,7 @@
 ---
 title: "英文写作、时事思辨一国家地理出版《GLOBAL ISSUES》"
 date: 2022-10-31 19:00:04
-tags: [英语启蒙]
+tags: [英语启蒙,小学,中学,写作,阅读理解,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2022/10/31/英文写作、时事思辨一国家地理出版《global-issues》/

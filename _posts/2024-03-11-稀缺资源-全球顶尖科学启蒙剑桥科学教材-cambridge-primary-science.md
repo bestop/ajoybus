@@ -1,7 +1,7 @@
 ---
 title: "稀缺资源 | 全球顶尖科学启蒙剑桥科学教材 Cambridge Primary Science"
 date: 2024-03-11 11:19:55
-tags: [原版教材, 文体科普, 英语启蒙]
+tags: [原版教材,文体科普,英语启蒙,小学,作业纸,科普]
 categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2024/03/11/稀缺资源-全球顶尖科学启蒙剑桥科学教材-cambridge-primary-science/

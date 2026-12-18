@@ -1,7 +1,7 @@
 ---
 title: "备考KET/PET的不二之选~新版剑桥COMPLETE系列，助力英语综合能力提升！"
 date: 2023-08-11 14:40:40
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,写作,口语,作业纸]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/08/11/备考ket-pet的不二之选新版剑桥complete系列，助力英语综合/

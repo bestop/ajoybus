@@ -1,7 +1,7 @@
 ---
 title: "轻松提升阅读和口语能力,小学阅读启蒙教材Read and retell"
 date: 2022-12-19 15:42:14
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,口语,阅读理解,作业纸,语文]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/12/19/轻松提升阅读和口语能力小学阅读启蒙教材read-and-retell/

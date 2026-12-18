@@ -1,7 +1,7 @@
 ---
 title: "提高阅读理解能力的绝佳训练书 Reading Comprehension Boosters"
 date: 2023-08-21 12:41:16
-tags: [英语启蒙]
+tags: [英语启蒙,阅读理解]
 categories: [英语启蒙]
 published: true
 permalink: /2023/08/21/提高阅读理解能力的绝佳训练书-reading-comprehension-boosters/

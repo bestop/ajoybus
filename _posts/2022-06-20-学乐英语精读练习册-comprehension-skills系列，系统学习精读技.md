@@ -1,7 +1,7 @@
 ---
 title: "学乐英语精读练习册 Comprehension Skills系列，系统学习精读技巧！"
 date: 2022-06-20 16:27:13
-tags: [英语启蒙]
+tags: [英语启蒙,小学,阅读理解,作业纸,绘本]
 categories: [英语启蒙]
 published: true
 permalink: /2022/06/20/学乐英语精读练习册-comprehension-skills系列，系统学习精读技/

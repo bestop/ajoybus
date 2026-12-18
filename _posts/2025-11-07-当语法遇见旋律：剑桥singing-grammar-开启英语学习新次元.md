@@ -1,7 +1,7 @@
 ---
 title: "当语法遇见旋律：剑桥Singing Grammar 开启英语学习新次元"
 date: 2025-11-07 15:50:36
-tags: [英语启蒙]
+tags: [英语启蒙,语法]
 categories: [英语启蒙]
 published: true
 permalink: /2025/11/07/当语法遇见旋律：剑桥singing-grammar-开启英语学习新次元/

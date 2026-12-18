@@ -1,7 +1,7 @@
 ---
 title: "美国权威自然拼读教材 ​Hooked on Phonics"
 date: 2024-07-17 11:24:42
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,幼儿园,分级阅读,自然拼读,词汇,阅读理解,作业纸,绘本,语文]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/07/17/美国权威自然拼读教材-​hooked-on-phonics/

@@ -1,7 +1,7 @@
 ---
 title: "经典科普入门读物Let’s Read and Find Out Science（科一科二）"
 date: 2022-08-01 16:02:43
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,小学,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/08/01/经典科普入门读物lets-read-and-find-out-science（科一科二）/

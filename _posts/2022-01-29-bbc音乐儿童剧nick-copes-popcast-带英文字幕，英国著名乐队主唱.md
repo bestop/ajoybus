@@ -1,7 +1,7 @@
 ---
 title: "BBC音乐儿童剧Nick Cope&#8217;s Popcast 带英文字幕，英国著名乐队主唱教娃学音乐！"
 date: 2022-01-29 10:05:00
-tags: [文体科普]
+tags: [文体科普,动画]
 categories: [文体科普]
 published: true
 permalink: /2022/01/29/bbc音乐儿童剧nick-copes-popcast-带英文字幕，英国著名乐队主唱/

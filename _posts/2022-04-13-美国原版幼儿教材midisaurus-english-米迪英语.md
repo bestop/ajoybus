@@ -1,7 +1,7 @@
 ---
 title: "美国原版幼儿教材Midisaurus English 米迪英语"
 date: 2022-04-13 12:23:53
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,幼儿园,自然拼读,高频词,写作,口语,听力,作业纸,绘本,儿歌]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/04/13/美国原版幼儿教材midisaurus-english-米迪英语/

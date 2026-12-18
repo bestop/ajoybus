@@ -1,7 +1,7 @@
 ---
 title: "迪士尼趣味自然拼读启蒙练习册Phonics and Reading"
 date: 2022-05-06 21:23:11
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,作业纸,动画]
 categories: [英语启蒙]
 published: true
 permalink: /2022/05/06/迪士尼趣味自然拼读启蒙练习册phonics-and-reading/

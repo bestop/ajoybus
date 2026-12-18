@@ -1,7 +1,7 @@
 ---
 title: "朗文探索少儿英语 Our Discovery Island"
 date: 2022-02-18 15:59:10
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,动画,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/02/18/朗文探索少儿英语-our-discovery-island/

@@ -1,7 +1,7 @@
 ---
 title: "分级阅读和名著阅读的完美结合 Usborne Reading Library"
 date: 2022-06-14 20:57:29
-tags: [英语启蒙]
+tags: [英语启蒙,幼儿园,分级阅读,自然拼读,儿歌]
 categories: [英语启蒙]
 published: true
 permalink: /2022/06/14/分级阅读和名著阅读的完美结合-usborne-reading-library-2/

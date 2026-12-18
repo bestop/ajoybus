@@ -1,7 +1,7 @@
 ---
 title: "稀缺教材！剑桥小学英语教材Guess What"
 date: 2022-03-01 09:25:13
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,中学,自然拼读,语法,作业纸,科普,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/03/01/稀缺教材！剑桥小学英语教材guess-what/

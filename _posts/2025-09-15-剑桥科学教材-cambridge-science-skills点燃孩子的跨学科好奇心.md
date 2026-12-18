@@ -1,7 +1,7 @@
 ---
 title: "剑桥科学教材 Cambridge Science Skills~点燃孩子的跨学科好奇心"
 date: 2025-09-15 16:09:23
-tags: [原版教材, 文体科普]
+tags: [原版教材,文体科普,小学,动画,科普,数理]
 categories: [原版教材, 文体科普]
 published: true
 permalink: /2025/09/15/剑桥科学教材-cambridge-science-skills点燃孩子的跨学科好奇心/

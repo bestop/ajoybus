@@ -1,7 +1,7 @@
 ---
 title: "全球最火的在线教育网站 BrainPop.Jr 全套数学视频"
 date: 2023-03-03 15:49:18
-tags: [数理思维]
+tags: [数理思维,小学,动画,数理]
 categories: [数理思维]
 published: true
 permalink: /2023/03/03/全球最火的在线教育网站-brainpop-jr-全套数学视频/

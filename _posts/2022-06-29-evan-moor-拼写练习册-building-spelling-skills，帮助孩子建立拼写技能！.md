@@ -1,7 +1,7 @@
 ---
 title: "Evan Moor 拼写练习册 Building Spelling Skills，帮助孩子建立拼写技能！"
 date: 2022-06-29 15:43:12
-tags: [英语启蒙]
+tags: [英语启蒙,小学,幼儿园,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2022/06/29/evan-moor-拼写练习册-building-spelling-skills，帮助孩子建立拼写技能！/

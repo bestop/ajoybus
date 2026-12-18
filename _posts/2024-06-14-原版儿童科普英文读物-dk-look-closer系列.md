@@ -1,7 +1,7 @@
 ---
 title: "原版儿童科普英文读物 DK Look closer系列"
 date: 2024-06-14 15:06:54
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,绘本,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2024/06/14/原版儿童科普英文读物-dk-look-closer系列/

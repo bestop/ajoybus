@@ -1,7 +1,7 @@
 ---
 title: "充满乐趣和智慧的儿童辩论播客节目Smash Boom Best，学辩论练听力"
 date: 2024-11-13 14:10:26
-tags: [英语启蒙]
+tags: [英语启蒙,听力,影视,数理]
 categories: [英语启蒙]
 published: true
 permalink: /2024/11/13/充满乐趣和智慧的儿童辩论播客节目smash-boom-best，学辩论/

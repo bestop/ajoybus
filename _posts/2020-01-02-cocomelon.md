@@ -2,6 +2,7 @@
 layout: post
 title: ABC Kids TV英语启蒙动画儿歌CoCoMelon
 categories: 英语启蒙
+tags: [英语启蒙,自然拼读,儿歌,动画]
 description: Nursery Rhymes慢速英语儿歌
 keywords: 英语, 动画
 ---

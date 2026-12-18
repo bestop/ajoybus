@@ -1,7 +1,7 @@
 ---
 title: "英语启蒙童谣开山鼻祖Barefoot Books 经典英文儿歌图画书，儿童语感启蒙神器~"
 date: 2023-03-13 14:09:56
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本,儿歌,动画,杂志]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/03/13/英语启蒙童瑶开山鼻祖barefoot-books-经典英文儿歌图画书，/

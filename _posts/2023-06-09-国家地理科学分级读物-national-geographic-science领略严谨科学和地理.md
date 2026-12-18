@@ -1,7 +1,7 @@
 ---
 title: "国家地理科学分级读物 National Geographic Science~领略严谨科学和地理人文"
 date: 2023-06-09 10:28:18
-tags: [原版教材, 文体科普, 英语启蒙]
+tags: [原版教材,文体科普,英语启蒙,小学,幼儿园,分级阅读,科普,运动]
 categories: [原版教材, 文体科普, 英语启蒙]
 published: true
 permalink: /2023/06/09/国家地理科学分级读物-national-geographic-science领略严谨科学和地理/

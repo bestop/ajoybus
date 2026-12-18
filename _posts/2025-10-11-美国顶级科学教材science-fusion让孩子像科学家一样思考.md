@@ -1,7 +1,7 @@
 ---
 title: "美国顶级科学教材science fusion~让孩子像科学家一样思考"
 date: 2025-10-11 10:54:03
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,小学,幼儿园,分级阅读,作业纸,绘本,科普,数理,语文]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2025/10/11/美国顶级科学教材science-fusion让孩子像科学家一样思考/

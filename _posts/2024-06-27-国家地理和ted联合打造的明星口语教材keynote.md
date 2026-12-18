@@ -1,7 +1,7 @@
 ---
 title: "国家地理和TED联合打造的明星口语教材~Keynote"
 date: 2024-06-27 10:48:29
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,口语,影视,科普]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2024/06/27/国家地理和ted联合打造的明星口语教材keynote/

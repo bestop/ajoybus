@@ -1,7 +1,7 @@
 ---
 title: "Welcome to系列儿童英文绘本，了解世界各国人文地理风俗节日，拓展知识面~~"
 date: 2023-09-02 11:30:36
-tags: [绘本童谣, 英语启蒙]
+tags: [绘本童谣,英语启蒙,绘本]
 categories: [绘本童谣, 英语启蒙]
 published: true
 permalink: /2023/09/02/welcome-to系列儿童英文绘本，了解世界各国人文地理风俗/

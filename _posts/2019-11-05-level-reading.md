@@ -2,6 +2,7 @@
 layout: post
 title: RAZ/海尼曼/牛津阅读树-分级阅读怎么选？
 categories: 英语启蒙
+tags: [英语启蒙,小学,幼儿园,分级阅读,自然拼读,词汇,绘本,儿歌,动画,科普,数理]
 description: 
 keywords: 英语, 绘本
 ---

@@ -1,7 +1,7 @@
 ---
 title: "专为亚洲儿童设计的多媒体交互课程《GoGo Phonics》，3个月学会自然拼读！"
 date: 2023-01-12 17:49:29
-tags: [英语启蒙]
+tags: [英语启蒙,小学,自然拼读,词汇,作业纸,语文]
 categories: [英语启蒙]
 published: true
 permalink: /2023/01/12/专为亚洲儿童设计的多媒体交互课程《gogo-phonics》，3个/

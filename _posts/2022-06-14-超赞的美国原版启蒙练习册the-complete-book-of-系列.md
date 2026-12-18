@@ -1,7 +1,7 @@
 ---
 title: "超赞的美国原版启蒙练习册The Complete Book of 系列"
 date: 2022-06-14 20:50:07
-tags: [数理思维, 英语启蒙]
+tags: [数理思维,英语启蒙,作业纸,数理]
 categories: [数理思维, 英语启蒙]
 published: true
 permalink: /2022/06/14/超赞的美国原版启蒙练习册the-complete-book-of-系列/

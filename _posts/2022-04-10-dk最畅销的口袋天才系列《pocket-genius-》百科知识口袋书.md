@@ -1,7 +1,7 @@
 ---
 title: "DK最畅销的口袋天才系列《Pocket Genius 》百科知识口袋书"
 date: 2022-04-10 10:44:57
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,科普]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2022/04/10/dk最畅销的口袋天才系列《pocket-genius-》百科知识口袋书/

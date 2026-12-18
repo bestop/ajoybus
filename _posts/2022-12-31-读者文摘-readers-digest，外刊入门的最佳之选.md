@@ -1,7 +1,7 @@
 ---
 title: "读者文摘 Reader&#8217;s Digest，外刊入门的最佳之选"
 date: 2022-12-31 08:03:24
-tags: [英语启蒙]
+tags: [英语启蒙,动画,杂志,运动]
 categories: [英语启蒙]
 published: true
 permalink: /2022/12/31/读者文摘-readers-digest，外刊入门的最佳之选/

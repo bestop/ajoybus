@@ -1,7 +1,7 @@
 ---
 title: "稀缺经典I牛津少儿英语自然拼读教材 Let&#8217;s Go Phonics"
 date: 2023-07-13 14:17:51
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,自然拼读,作业纸]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2023/07/13/稀缺经典i牛津少儿英语自然拼读教材-lets-go-phonics/

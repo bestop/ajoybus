@@ -1,7 +1,7 @@
 ---
 title: "麦克米伦Macmillan阅读理解练习册 G1-G6，阅读练习就像读绘本一样有趣"
 date: 2022-06-09 19:39:09
-tags: [英语启蒙]
+tags: [英语启蒙,阅读理解,作业纸,绘本,科普]
 categories: [英语启蒙]
 published: true
 permalink: /2022/06/09/麦克米伦macmillan阅读理解练习册-g1-g6，阅读练习就像读绘/

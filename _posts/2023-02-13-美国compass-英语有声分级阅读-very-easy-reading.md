@@ -1,7 +1,7 @@
 ---
 title: "美国Compass 英语有声分级阅读 Very Easy Reading"
 date: 2023-02-13 15:25:43
-tags: [英语启蒙]
+tags: [英语启蒙,分级阅读,阅读理解]
 categories: [英语启蒙]
 published: true
 permalink: /2023/02/13/美国compass-英语有声分级阅读-very-easy-reading/

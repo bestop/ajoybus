@@ -1,7 +1,7 @@
 ---
 title: '诺贝尔奖科普动画片《平博士密码》'
 date: 2021-02-01 10:43:43
-tags: [数理思维]
+tags: [数理思维,动画,科普]
 categories: [数理思维]
 published: true
 hideInList: false

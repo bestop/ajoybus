@@ -1,7 +1,7 @@
 ---
 title: "Active Phonics 自然拼读教材，学习活动超丰富，轻松掌握自然拼读！"
 date: 2022-12-13 15:49:43
-tags: [英语启蒙]
+tags: [英语启蒙,自然拼读,高频词,作业纸]
 categories: [英语启蒙]
 published: true
 permalink: /2022/12/13/active-phonics-自然拼读教材，学习活动超丰富，轻松掌握自/

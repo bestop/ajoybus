@@ -1,7 +1,7 @@
 ---
 title: "超火的剑桥新思维少儿英语Super Minds"
 date: 2022-08-03 11:46:58
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,语法,作业纸,动画,数理]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2022/08/03/超火的剑桥新思维少儿英语super-minds/

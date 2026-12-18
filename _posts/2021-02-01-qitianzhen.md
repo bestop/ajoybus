@@ -1,7 +1,7 @@
 ---
 title: '七田真全脑开发 | 3-7岁儿童全脑能力培养'
 date: 2021-02-01 10:43:43
-tags: [数理思维]
+tags: [数理思维,小学,作业纸,数理]
 categories: [数理思维]
 published: true
 hideInList: false

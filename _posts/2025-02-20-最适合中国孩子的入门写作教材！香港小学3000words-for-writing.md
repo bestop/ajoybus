@@ -1,7 +1,7 @@
 ---
 title: "最适合中国孩子的入门写作教材！香港小学3000+Words For Writing"
 date: 2025-02-20 21:21:59
-tags: [原版教材, 英语启蒙]
+tags: [原版教材,英语启蒙,小学,词汇,语法,写作,作业纸]
 categories: [原版教材, 英语启蒙]
 published: true
 permalink: /2025/02/20/最适合中国孩子的入门写作教材！香港小学3000words-for-writing/

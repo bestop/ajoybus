@@ -1,7 +1,7 @@
 ---
 title: "英文原版物理入门书Early Bird Physics，轻松搞定物理启蒙！"
 date: 2023-06-12 16:14:32
-tags: [文体科普, 英语启蒙]
+tags: [文体科普,英语启蒙,中学,绘本]
 categories: [文体科普, 英语启蒙]
 published: true
 permalink: /2023/06/12/英文原版物理入门书early-bird-physics，轻松搞定物理启蒙！/
