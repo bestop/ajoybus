@@ -85,6 +85,12 @@ navs:
 subscribe_rss: /feed.xml
 
 # ---------------- #
+#    RSS Feed      #
+# ---------------- #
+feed:
+    limit: 30
+
+# ---------------- #
 #      Jekyll      #
 # ---------------- #
 markdown: kramdown
