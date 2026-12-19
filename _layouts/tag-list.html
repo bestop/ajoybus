@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<section class="collection-head small geopattern" data-pattern-id="{{ page.title | truncate: 15, '' }}">
+    <div class="container">
+        <div class="columns">
+            <div class="column two-thirds">
+                <div class="collection-title">
+                    <h1 class="collection-header">{{ page.title }}</h1>
+                    <div class="collection-info">
+                        <span class="meta-info">
+                            <span class="octicon octicon-tag"></span>
+                            共 {{ site.tags[page.tag] | size }} 篇文章
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="column one-third mobile-hidden">
+              {% include sidebar-qrcode.html %}
+            </div>
+        </div>
+    </div>
+</section>
+<!-- / .banner -->
+<section class="container posts-content">
+    <p style="margin-bottom:1em;"><a href="{{ site.url }}/tags/">&laquo; 返回标签总览</a></p>
+    <ol class="posts-list">
+    {% assign tag_posts = site.tags[page.tag] | sort: 'date' | reverse %}
+    {% for post in tag_posts %}
+    <li class="posts-list-item">
+        <span class="posts-list-meta">{{ post.date | date:"%Y-%m-%d" }}</span>
+        <a class="posts-list-name" href="{{ site.url }}{{ post.url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+    </ol>
+</section>
+<!-- /section.content -->

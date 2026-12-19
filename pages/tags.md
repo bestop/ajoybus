@@ -16,9 +16,9 @@ permalink: /tags/
 {% for item in sorted_tags %}
 {% assign parts = item | split: ':' %}
 {% assign count = parts[0] | minus: 10000 %}
-  <span style="display:inline-block;padding:3px 10px;border:1px solid #d3d3d3;border-radius:12px;background-color:#f5f8fc;font-size:14px;">
+  <a href="{{ site.url }}/tags/{{ parts[1] }}/" title="{{ parts[1] }}相关文章列表" style="display:inline-block;padding:3px 10px;border:1px solid #d3d3d3;border-radius:12px;background-color:#f5f8fc;font-size:14px;text-decoration:none;color:#24292e;">
     {{ parts[1] }} <span class="badge" style="background-color:#a0c3e8;">{{ count }}</span>
-  </span>
+  </a>
 {% endfor %}
 </div>
 </section>
